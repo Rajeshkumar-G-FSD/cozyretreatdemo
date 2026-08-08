@@ -1,0 +1,6 @@
+{
+  "name": "Terra Interiors",
+  "description": "Wellness-inspired interior design website and interactive client consultation portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
