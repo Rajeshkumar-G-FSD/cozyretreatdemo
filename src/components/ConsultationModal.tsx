@@ -37,7 +37,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({
       setStep((prev) => (prev + 1) as 1 | 2 | 3);
     } else {
       // Complete submission
-      const code = 'TERRA-' + Math.floor(100000 + Math.random() * 900000);
+      const code = 'COZY-' + Math.floor(100000 + Math.random() * 900000);
       setConfirmationCode(code);
       setSubmitted(true);
     }

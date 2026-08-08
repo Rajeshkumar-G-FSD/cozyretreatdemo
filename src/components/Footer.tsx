@@ -25,7 +25,7 @@ export const Footer: React.FC<{ onOpenConsultation: () => void }> = ({ onOpenCon
             <svg className="w-7 h-7 text-[#5e6540]" fill="currentColor" viewBox="0 0 24 24">
               <path d="M12 2L2 22h20L12 2zm0 4.5l6.5 13h-13L12 6.5z" />
             </svg>
-            <span className="font-serif text-2xl font-semibold text-[#5e6540]">Terra Interiors</span>
+            <span className="font-serif text-2xl font-semibold text-[#5e6540]">Cozy Retreat</span>
           </div>
           <p className="text-sm text-[#504539] mb-6 max-w-sm leading-relaxed">
             Wellness-inspired interior architecture and full-service residential design blending natural beauty, bio-centric function, and soulful craftsmanship.
@@ -39,7 +39,7 @@ export const Footer: React.FC<{ onOpenConsultation: () => void }> = ({ onOpenCon
             {subscribed ? (
               <div className="flex items-center gap-2 text-xs font-semibold text-[#5e6540]">
                 <Check className="w-4 h-4" />
-                <span>Thank you! Welcome to the Terra community.</span>
+                <span>Thank you! Welcome to the Cozy Retreat community.</span>
               </div>
             ) : (
               <form onSubmit={handleNewsletter} className="flex gap-2">
@@ -126,13 +126,13 @@ export const Footer: React.FC<{ onOpenConsultation: () => void }> = ({ onOpenCon
               </button>
             </li>
             <li>
-              <a href="mailto:hello@terrainteriors.com" className="text-[#504539] hover:text-[#5e6540] transition-colors">
-                hello@terrainteriors.com
+              <a href="mailto:hello@cozyretreat.com" className="text-[#504539] hover:text-[#5e6540] transition-colors">
+                hello@cozyretreat.com
               </a>
             </li>
             <li>
               <a href="https://instagram.com" target="_blank" rel="noreferrer" className="text-[#504539] hover:text-[#5e6540] transition-colors">
-                Instagram @terrainteriors
+                Instagram @cozyretreat
               </a>
             </li>
           </ul>
@@ -140,7 +140,7 @@ export const Footer: React.FC<{ onOpenConsultation: () => void }> = ({ onOpenCon
       </div>
 
       <div className="border-t border-[#dfd9d1] py-6 text-center text-xs text-[#504539]">
-        <p>© 2026 Terra Interiors. Organic Spaces. Inspired Living.</p>
+        <p>© 2026 Cozy Retreat. Organic Spaces. Inspired Living.</p>
       </div>
 
       {/* Policy Modal */}
@@ -157,12 +157,12 @@ export const Footer: React.FC<{ onOpenConsultation: () => void }> = ({ onOpenCon
             <div className="text-xs text-[#504539] leading-relaxed space-y-3 mb-6 font-sans">
               {activePolicy === 'privacy' ? (
                 <>
-                  <p>At Terra Interiors, we respect your privacy and handle all consultation requests and client project information with strict confidentiality.</p>
+                  <p>At Cozy Retreat, we respect your privacy and handle all consultation requests and client project information with strict confidentiality.</p>
                   <p>We do not sell, rent, or share personal contact info, floorplans, or room photographs with third parties.</p>
                 </>
               ) : (
                 <>
-                  <p>All design concepts, photorealistic renderings, and specification schedules produced by Terra Interiors remain intellectual property until full contract execution.</p>
+                  <p>All design concepts, photorealistic renderings, and specification schedules produced by Cozy Retreat remain intellectual property until full contract execution.</p>
                   <p>Consultation availability and estimated project turnaround schedules are subject to trade procurement availability.</p>
                 </>
               )}

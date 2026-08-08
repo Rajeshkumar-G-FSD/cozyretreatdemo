@@ -1,6 +1,6 @@
 import { Service, Project, Testimonial, ProcessStep, StyleQuizQuestion, StyleResult, JournalArticle } from '../types';
 
-export const HERO_IMAGE = "https://lh3.googleusercontent.com/aida-public/AB6AXuBcln41fyKhfdGkPLmsYfWJ6LL85EsL8oz4JmeDty-6aT_W66qvaA0IK_cHpz0w9Qj7nsI8Tiz760LvSgzs4sPPtembHSDN2ZiOqcWatVfWRZno0L3Kv1z2CRQbTaDs7zmhtYUS2tQpMK7IfMeSdLDM2IB6D1KoIvvdksRBS7kl3dLGH3lY1P04Kn8Ov23D_goJGPY--0Lz9flhZCGDs9OpIEueGkpVv5vqKLjnGp0waEaer6HM5YQX";
+export const HERO_IMAGE = '/images/ooty_cozy_retreat_villa_view.png';
 
 export const SERVICES: Service[] = [
   {
@@ -8,7 +8,7 @@ export const SERVICES: Service[] = [
     title: 'Full-Service Interior Design',
     description: 'From concept to completion, we handle every detail with care.',
     iconName: 'sparkles',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBENTwQsmXCBpo15ufO6a1owh-SJfpvvxXmTVyzdGrNbNJHo2yOuZ_3bIJ_gIUvDqtlA164ymMD3myFHePu56pOJgLBnXrrbZMVLnTT1-yPWt1KG3WT78LO_iNmTz2TjJnN4vkkqpjlwQfXwobrpEtBUKrkJlQSzHzlMmfsQpzGEct83MI64kJqioHVuFSKe0vq94Gs00l3Vf2BuZBGyckoM2Sw6Pm4UdamwtXCLrirnBoLEEw_J-Ai',
+    image: '/images/ooty_cozy_retreat_villa_view.png',
     detailedScope: [
       'Comprehensive architectural space planning & layout optimization',
       'Custom furniture, millwork, & textile selection',
@@ -30,7 +30,7 @@ export const SERVICES: Service[] = [
     title: 'Kitchen & Bath Design',
     description: 'Beautiful, functional spaces designed for everyday rituals.',
     iconName: 'archive',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCnzwqQ2vaojBTJU-7Hv2B2vgJUo4AXix08BrOjBicz8Kdy4IdE3onow1EwbCZzaTuyUGM79aFncc_5xFsKFsMqE7gVhCn8vr4L-YOqSvbmKPz1FKPW0EoSszMXkVevntvCUiM93RRgg5udUdnpwSuCDhZN2LmUrx1g2ahJH_CgkxgsMnouW9pmIcz1bpWbJd06ge93FZxgVFnmVrKbsfimGc3zyULHhEW8-oPQEpqzQTpmvpouV6NL',
+    image: '/images/ooty_cozy_retreat_kitchen.png',
     detailedScope: [
       'Custom cabinetry, millwork, and island spatial geometry',
       'Organic stone countertop, plaster, and handcrafted tile curation',
@@ -52,7 +52,7 @@ export const SERVICES: Service[] = [
     title: 'Styling & Decor',
     description: 'Curated pieces and finishing touches that bring your home to life.',
     iconName: 'sliders',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuC2zXcnpTIybXr4EbsFpIsPXf8LLa2K5l15kvoNSBgIPrEQfSTQsNm28EJoiXc40C6HwsazFmAaRHjR93D3kPVn7wzhY3jezwtY1WVtfJXM0z_HM4i5jcfC0fhbzCIqGiMj0P7h2wKPEWIh_ZzaLqvHLEY6yA35XecAPNPxNcOC_-F9Q6B3avGBssnb1TvJDULNEK-GAzAcAKyEuWzn-R2zl0opEYUAz_xaPjDzO6ZHtkmVNxoSoD7L',
+    image: '/images/ooty_cozy_retreat_family_sitting_room.png',
     detailedScope: [
       'Art curation & organic vintage vessel sourcing',
       'Textile layering: Belgian linen, raw wool, silk & jute accents',
@@ -73,7 +73,7 @@ export const SERVICES: Service[] = [
     title: 'E-Design',
     description: 'Virtual design services, anywhere you are.',
     iconName: 'monitor',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDpSYyq54ZwDaAP26rxRa236AzFQ4SqY3RWjf6d40CaD4bk587QylZRH9qiDFDKH-Op2XyIZ1shwiLNqJ9luyv-qxf8C2Q3I0CzuZgcXLNue8zPHCEwiQYYssKcyumU93WWCuPhwgkJZfu--u6BK5XFP6zUwFXv5yHj3yFNPZHknVvUEoHQNS0bGRzoqpg0ZLLnglBi-cRpYTRsVHubzD9Du2SFPAjPoHM65kK2Wj4ey6WLXtBL4iFJ',
+    image: '/images/ooty_cozy_retreat_double_room.png',
     detailedScope: [
       'Virtual consultation & lifestyle review',
       'Custom moodboard & spatial floorplan layout',
@@ -99,7 +99,7 @@ export const PROJECTS: Project[] = [
     location: 'Austin, Texas',
     category: 'Living',
     cornerClass: 'rounded-t-[40px] rounded-bl-[40px]',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCNNJci1vFUSiC9raDbhhaazJEnmqT_YD-Ir9Sv2ne0IJthemNxvmZM8xmAyGHQKgOJ5rhgq8ClelxS6A5ipzKdBaXWuEVTr3Tciy0KdximL8spyTsXGJLHo8Ax3xlwlJc9r_pWBGTjGFUOnfaix919s7twNmpzg2kbqPEmPw8Pac1Msvtwd7HnDkjaXfRVhWafBvEcSsq2N973BT5MLLiieJ5ao00dmLTqctBXk8uxc6TW0tddhm0D',
+    image: '/images/ooty_cozy_retreat_nature_view.png',
     description: 'A light-filled sanctuary combining whitewashed oak, lime plaster walls, and custom curved boucle seating designed to foster quiet reflection.',
     scope: 'Full Living & Dining Room Renovation',
     timeline: '12 Weeks',
@@ -107,8 +107,8 @@ export const PROJECTS: Project[] = [
     materialPalette: ['Limewash Plaster', 'White Oak', 'Organic Bouclé', 'Travertine', 'Raw Linen'],
     clientQuote: 'Marisa transformed our living space into an oasis of calm that immediately grounds us after a long day.',
     gallery: [
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuCNNJci1vFUSiC9raDbhhaazJEnmqT_YD-Ir9Sv2ne0IJthemNxvmZM8xmAyGHQKgOJ5rhgq8ClelxS6A5ipzKdBaXWuEVTr3Tciy0KdximL8spyTsXGJLHo8Ax3xlwlJc9r_pWBGTjGFUOnfaix919s7twNmpzg2kbqPEmPw8Pac1Msvtwd7HnDkjaXfRVhWafBvEcSsq2N973BT5MLLiieJ5ao00dmLTqctBXk8uxc6TW0tddhm0D',
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuBcln41fyKhfdGkPLmsYfWJ6LL85EsL8oz4JmeDty-6aT_W66qvaA0IK_cHpz0w9Qj7nsI8Tiz760LvSgzs4sPPtembHSDN2ZiOqcWatVfWRZno0L3Kv1z2CRQbTaDs7zmhtYUS2tQpMK7IfMeSdLDM2IB6D1KoIvvdksRBS7kl3dLGH3lY1P04Kn8Ov23D_goJGPY--0Lz9flhZCGDs9OpIEueGkpVv5vqKLjnGp0waEaer6HM5YQX'
+      '/images/ooty_cozy_retreat_nature_view.png',
+      '/images/ooty_cozy_retreat_balconyview.png'
     ]
   },
   {
@@ -117,7 +117,7 @@ export const PROJECTS: Project[] = [
     location: 'Seattle, Washington',
     category: 'Kitchen',
     cornerClass: 'rounded-[40px]',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuD515Oj7dAVTS-WhxAQMgbMaFKmK_HqH5ckqT8puICl7tFQhlsJzDLJWZ9c_YJJd6eQAsqsCyJu-6gCEGAOmdxxERqZS6wD0Pz5JuNVBLnwTeawOBVIA2R4xUo0bAZl4iQBXYPVH7ba-HhAMb2WBZM_pUOAqRUoK0gT-lkmNUWk_38LGFdFqINInSJEbLkZfovrXynj6gFU-QFBcJkTQKDNQd9500MJHCXX1ZzrA4JUvfaaxgYoDECD',
+    image: '/images/ooty_cozy_retreat_family_bedview.png',
     description: 'An earthy culinary kitchen embracing moss green custom cabinetry, unlacquered brass hardware, and reclaimed cedar ceiling beams.',
     scope: 'Complete Kitchen Remodel & Pantry',
     timeline: '10 Weeks',
@@ -125,8 +125,8 @@ export const PROJECTS: Project[] = [
     materialPalette: ['Moss Green Cabinetry', 'Unlacquered Brass', 'Reclaimed Cedar', 'Soapstone Countertops', 'Handmade Zellige Tile'],
     clientQuote: 'Cooking in this kitchen is now our favorite daily ritual. The harmony of textures feels effortless.',
     gallery: [
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuD515Oj7dAVTS-WhxAQMgbMaFKmK_HqH5ckqT8puICl7tFQhlsJzDLJWZ9c_YJJd6eQAsqsCyJu-6gCEGAOmdxxERqZS6wD0Pz5JuNVBLnwTeawOBVIA2R4xUo0bAZl4iQBXYPVH7ba-HhAMb2WBZM_pUOAqRUoK0gT-lkmNUWk_38LGFdFqINInSJEbLkZfovrXynj6gFU-QFBcJkTQKDNQd9500MJHCXX1ZzrA4JUvfaaxgYoDECD',
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuCnzwqQ2vaojBTJU-7Hv2B2vgJUo4AXix08BrOjBicz8Kdy4IdE3onow1EwbCZzaTuyUGM79aFncc_5xFsKFsMqE7gVhCn8vr4L-YOqSvbmKPz1FKPW0EoSszMXkVevntvCUiM93RRgg5udUdnpwSuCDhZN2LmUrx1g2ahJH_CgkxgsMnouW9pmIcz1bpWbJd06ge93FZxgVFnmVrKbsfimGc3zyULHhEW8-oPQEpqzQTpmvpouV6NL'
+      '/images/ooty_cozy_retreat_kitchen.png',
+      '/images/ooty_cozy_retreat_family_diningarea.png'
     ]
   },
   {
@@ -135,7 +135,7 @@ export const PROJECTS: Project[] = [
     location: 'San Diego, California',
     category: 'Full Residence',
     cornerClass: 'rounded-[40px]',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCkKI6CbhNf7hFqbc13i-NZ9iwOhF5nLCf_Y4ysajaOnUtvIdwbZPtsiF3jSdLTwvA2GWx-Hg4wgqPCrojSmOP-hN_uPjo3GEuQNwMbCU0poJPgBVmQL9-TZTMXTm9BJc-f8Oohg2Ycnj0QagaPNpGMZGwvNeQsf661dKoKoQyhO-ij96mPOGJrg_LoPc2bL8YfWRyngOPt8qkNL15GoqRlZj_vCozfrRr36OllRjp4LFiZzNPzx_oo',
+    image: '/images/ooty_cozy_retreat_sunsetview.png',
     description: 'Coastal Mediterranean organic architecture featuring arched doorways, terra cotta floor tiles, and open indoor-outdoor flow toward ocean views.',
     scope: 'Whole Home Interior Design & Furnishings',
     timeline: '18 Weeks',
@@ -143,7 +143,8 @@ export const PROJECTS: Project[] = [
     materialPalette: ['Terra Cotta Tile', 'Tadelakt Plaster', 'Rattan', 'Aged Oak', 'Bronze Accent Fixtures'],
     clientQuote: 'The seamless flow between indoors and outdoors embodies true California coastal luxury.',
     gallery: [
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuCkKI6CbhNf7hFqbc13i-NZ9iwOhF5nLCf_Y4ysajaOnUtvIdwbZPtsiF3jSdLTwvA2GWx-Hg4wgqPCrojSmOP-hN_uPjo3GEuQNwMbCU0poJPgBVmQL9-TZTMXTm9BJc-f8Oohg2Ycnj0QagaPNpGMZGwvNeQsf661dKoKoQyhO-ij96mPOGJrg_LoPc2bL8YfWRyngOPt8qkNL15GoqRlZj_vCozfrRr36OllRjp4LFiZzNPzx_oo'
+      '/images/ooty_cozy_retreat_sunsetview.png',
+      '/images/ooty_cozy_retreat_naturalview.png'
     ]
   },
   {
@@ -152,7 +153,7 @@ export const PROJECTS: Project[] = [
     location: 'Portland, Oregon',
     category: 'Bath',
     cornerClass: 'rounded-t-[40px] rounded-br-[40px]',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBT0r9vrUQsMuKGZn0mwbka-wPHcaygvOAmov1MB7IAXGpYcy_30ON1OIKF8knGO4lRaCf4LM2MJCo0LHOdx2s29LKmzTV_CaWPVJwiUmgHqJr29uSBkBDGule7Dqmp2ZdDhvG7ZDBvoLwdOldeYWdcindCy_xZEfrjP_sx1axZuVKzYBFvCDF-hY1Hj-nW5ZjUMZr9r_n5Ra-p66VS89XT3OisCWZ7Jq3Vb9Hmv99YTxXozceF-BfB',
+    image: '/images/ooty_cozy_retreat_sideview.png',
     description: 'A spa-like primary bathroom retreat built with monolithic stone soaking tub, warm cedar slat walls, and soft integrated ambient niche lighting.',
     scope: 'Primary Suite Bath Transformation',
     timeline: '8 Weeks',
@@ -160,7 +161,8 @@ export const PROJECTS: Project[] = [
     materialPalette: ['Volcanic Stone', 'Cedar Slats', 'Matte Plaster', 'Brushed Copper', 'Frosted Fluted Glass'],
     clientQuote: 'Stepping into this bathroom feels like entering a world-class wellness spa in our own home.',
     gallery: [
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuBT0r9vrUQsMuKGZn0mwbka-wPHcaygvOAmov1MB7IAXGpYcy_30ON1OIKF8knGO4lRaCf4LM2MJCo0LHOdx2s29LKmzTV_CaWPVJwiUmgHqJr29uSBkBDGule7Dqmp2ZdDhvG7ZDBvoLwdOldeYWdcindCy_xZEfrjP_sx1axZuVKzYBFvCDF-hY1Hj-nW5ZjUMZr9r_n5Ra-p66VS89XT3OisCWZ7Jq3Vb9Hmv99YTxXozceF-BfB'
+      '/images/ooty_cozy_retreat_sideview.png',
+      '/images/ooty_cozy_retreat_family_bed.png'
     ]
   },
   {
@@ -169,15 +171,16 @@ export const PROJECTS: Project[] = [
     location: 'Napa Valley, California',
     category: 'Retreat',
     cornerClass: 'rounded-[40px]',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBENTwQsmXCBpo15ufO6a1owh-SJfpvvxXmTVyzdGrNbNJHo2yOuZ_3bIJ_gIUvDqtlA164ymMD3myFHePu56pOJgLBnXrrbZMVLnTT1-yPWt1KG3WT78LO_iNmTz2TjJnN4vkkqpjlwQfXwobrpEtBUKrkJlQSzHzlMmfsQpzGEct83MI64kJqioHVuFSKe0vq94Gs00l3Vf2BuZBGyckoM2Sw6Pm4UdamwtXCLrirnBoLEEw_J-Ai',
+    image: '/images/ooty_cozy_retreat_villa_teraceview.png',
     description: 'A peaceful vineyard retreat featuring layered earth tones, exposed oak beams, hand-woven linens, and soft morning natural light.',
     scope: 'Primary Guest Suite & Sitting Room',
     timeline: '9 Weeks',
     sqft: '1,200 sq ft',
     materialPalette: ['Raw Silk', 'Natural Clay', 'Brushed Brass', 'Woven Seagrass', 'Aged Walnut'],
-    clientQuote: 'Terra Interiors brought a quiet luxury to our Napa estate that our guests rave about.',
+    clientQuote: 'Cozy Retreat brought a quiet luxury to our Napa estate that our guests rave about.',
     gallery: [
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuBENTwQsmXCBpo15ufO6a1owh-SJfpvvxXmTVyzdGrNbNJHo2yOuZ_3bIJ_gIUvDqtlA164ymMD3myFHePu56pOJgLBnXrrbZMVLnTT1-yPWt1KG3WT78LO_iNmTz2TjJnN4vkkqpjlwQfXwobrpEtBUKrkJlQSzHzlMmfsQpzGEct83MI64kJqioHVuFSKe0vq94Gs00l3Vf2BuZBGyckoM2Sw6Pm4UdamwtXCLrirnBoLEEw_J-Ai'
+      '/images/ooty_cozy_retreat_villa_teraceview.png',
+      '/images/ooty_cozy_retreat_balconyview.png'
     ]
   }
 ];
@@ -186,10 +189,10 @@ export const FOUNDER_DATA = {
   name: 'Marisa',
   title: 'Founder & Principal Designer',
   quote: 'Designing with intention. Rooted in nature.',
-  bioParagraph1: "Hi, I'm Marisa. Terra Interiors was born from my love of natural materials, mindful living, and the belief that our homes should support our well-being.",
+  bioParagraph1: "Hi, I'm Marisa. Cozy Retreat was born from my love of natural materials, mindful living, and the belief that our homes should support our well-being.",
   bioParagraph2: 'Every project is a collaboration. I take the time to understand your story, your needs, and your lifestyle to create spaces that are as beautiful as they are meaningful.',
-  imageMain: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAZ6BUr_Yovegohcq-6aCqswSENQtLW10507SCBv2gJ43--EwrUo5v8mJgC3cFYJsFOaUurDTkFgq2FJghPk8zHUv6hCvaoJyiLCeLaXL2fGRWLh1TdGjPg4zrtSzZrIqWhoIQQUncZcxKNfHKAguddvuIn7g0cbCFKIBAYiYEUeJ9varP0yk0vx5nSEakukWC5sg8H2_wzuxd2KmCj56oBsKcnidJsy72nTnA1s_YwJG6JBKB1O1OE',
-  imageDetail: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAGGE1mi7nVCnybalLFYYbfQbGT8auSN2mA841slwfMNC8GUlAuptCRwxmc-q4TcJSIoi8tsQ__zVvFYo8Ibu3QqFeTrf1FQzyopBZ3NRRYMPfVSilWmvAdbZnzdp94XgbX7F1bEVJmDRE3wrCHNSmDapwWz5DDuEhexatQRnpe4okXBDG84v0En34Y6vPE5l4V_70xZrVpjW22GmTPFMD5oxshvJOY6Sb2bvMmmI8iKNe1el37TqBm',
+  imageMain: '/images/ooty_cozy_retreat_family_hallview.png',
+  imageDetail: '/images/ooty_cozy_retreat_balconyview.png',
   ethosPoints: [
     'Bio-centric space design honoring circadian rhythms & natural light',
     'Sustainable, non-toxic, plastic-free material sourcing',
@@ -265,7 +268,7 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     id: 'michelle-r',
-    quote: 'Terra Interiors exceeded every expectation. Thoughtful, professional, and incredibly talented.',
+    quote: 'Cozy Retreat exceeded every expectation. Thoughtful, professional, and incredibly talented.',
     name: 'MICHELLE R.',
     location: 'Napa Valley, California',
     avatar: 'https://lh3.googleusercontent.com/aida-public/AB6AXuA6duG2FMrSwTjPVJ9GuX3naCEw19Eru_cF9JPpFOtt4Uo8sIYqJj3hfEmgAPWT6VR3sEpga3VdPkaG6DCd7dXPkSiO77FvDcf3xWo5mx0q8lCJesXwEpe9ZFXGRY7j3oMwXSFtOIcSCB_IhbP2xMN4V9VoLFSa7QDa2v4IcbwDjU2r03pDhHg5sVK3nxbQgaxI2xZAgUpelwzyqOLnN3lVITcob01GxX2GKfFlI7W5mk5HhYK4XjbM',
@@ -376,7 +379,7 @@ export const STYLE_RESULTS: Record<string, StyleResult> = {
     description: 'Your aesthetic balances architectural precision with soft, fluid forms. You thrive in light-filled spaces anchored by rich white oak, limewash plaster, and tactile cream bouclé.',
     materials: ['Limewash Plaster', 'White Oak', 'Cream Bouclé', 'Honed Travertine', 'Unlacquered Brass'],
     recommendedColors: ['#F8F3EA (Ivory Canvas)', '#5e6540 (Sage Olive)', '#46483e (Warm Charcoal)', '#c4774f (Terracotta)'],
-    heroImage: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBcln41fyKhfdGkPLmsYfWJ6LL85EsL8oz4JmeDty-6aT_W66qvaA0IK_cHpz0w9Qj7nsI8Tiz760LvSgzs4sPPtembHSDN2ZiOqcWatVfWRZno0L3Kv1z2CRQbTaDs7zmhtYUS2tQpMK7IfMeSdLDM2IB6D1KoIvvdksRBS7kl3dLGH3lY1P04Kn8Ov23D_goJGPY--0Lz9flhZCGDs9OpIEueGkpVv5vqKLjnGp0waEaer6HM5YQX',
+    heroImage: '/images/ooty_cozy_retreat_villa_view.png',
     recommendedService: 'Full-Service Interior Design'
   },
   'earthy-minimalist': {
@@ -385,7 +388,7 @@ export const STYLE_RESULTS: Record<string, StyleResult> = {
     description: 'You value calm over clutter. Your ideal sanctuary utilizes low-contrast neutral tones, raw soapstone, matte plaster finishes, and curated vintage objects.',
     materials: ['Matte Clay Plaster', 'Soapstone', 'Raw Belgian Linen', 'Ebonized Oak'],
     recommendedColors: ['#dfd9d1 (Soft Stone)', '#201b16 (Charcoal)', '#5e6540 (Olive Leaf)'],
-    heroImage: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBENTwQsmXCBpo15ufO6a1owh-SJfpvvxXmTVyzdGrNbNJHo2yOuZ_3bIJ_gIUvDqtlA164ymMD3myFHePu56pOJgLBnXrrbZMVLnTT1-yPWt1KG3WT78LO_iNmTz2TjJnN4vkkqpjlwQfXwobrpEtBUKrkJlQSzHzlMmfsQpzGEct83MI64kJqioHVuFSKe0vq94Gs00l3Vf2BuZBGyckoM2Sw6Pm4UdamwtXCLrirnBoLEEw_J-Ai',
+    heroImage: '/images/ooty_cozy_retreat_family_hall.png',
     recommendedService: 'Styling & Decor'
   },
   'japandi-warmth': {
@@ -394,7 +397,7 @@ export const STYLE_RESULTS: Record<string, StyleResult> = {
     description: 'Your ideal home is a serene haven celebrating craftsmanship, understated simplicity, natural light, and organic textures that age gracefully.',
     materials: ['Aged Cedar Slats', 'Hand-thrown Ceramics', 'Woven Seagrass', 'Frosted Glass'],
     recommendedColors: ['#F8F3EA (Rice Paper)', '#89502b (Warm Amber)', '#5e6540 (Forest Olive)'],
-    heroImage: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBT0r9vrUQsMuKGZn0mwbka-wPHcaygvOAmov1MB7IAXGpYcy_30ON1OIKF8knGO4lRaCf4LM2MJCo0LHOdx2s29LKmzTV_CaWPVJwiUmgHqJr29uSBkBDGule7Dqmp2ZdDhvG7ZDBvoLwdOldeYWdcindCy_xZEfrjP_sx1axZuVKzYBFvCDF-hY1Hj-nW5ZjUMZr9r_n5Ra-p66VS89XT3OisCWZ7Jq3Vb9Hmv99YTxXozceF-BfB',
+    heroImage: '/images/ooty_cozy_retreat_sideview.png',
     recommendedService: 'Kitchen & Bath Design'
   },
   'mediterranean-sanctuary': {
@@ -403,7 +406,7 @@ export const STYLE_RESULTS: Record<string, StyleResult> = {
     description: 'You are inspired by coastal landscapes, warm terra cotta floors, breeze-filled linen drapes, and organic stone surfaces made for gathering.',
     materials: ['Terracotta Tile', 'Tadelakt Plaster', 'Rattan & Bamboo', 'Aged Walnut'],
     recommendedColors: ['#c4774f (Clay Terracotta)', '#f0e9df (Sunwashed Linen)', '#5e6540 (Wild Sage)'],
-    heroImage: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCkKI6CbhNf7hFqbc13i-NZ9iwOhF5nLCf_Y4ysajaOnUtvIdwbZPtsiF3jSdLTwvA2GWx-Hg4wgqPCrojSmOP-hN_uPjo3GEuQNwMbCU0poJPgBVmQL9-TZTMXTm9BJc-f8Oohg2Ycnj0QagaPNpGMZGwvNeQsf661dKoKoQyhO-ij96mPOGJrg_LoPc2bL8YfWRyngOPt8qkNL15GoqRlZj_vCozfrRr36OllRjp4LFiZzNPzx_oo',
+    heroImage: '/images/ooty_cozy_retreat_sunsetview.png',
     recommendedService: 'Full-Service Interior Design'
   }
 };
@@ -418,10 +421,10 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     excerpt: 'Discover how arched doorways, curved sofa silhouettes, and bio-centric forms relieve daily stress and create intuitive spatial rhythm.',
     content: [
       'For decades, modern interior architecture was dominated by rigid right angles and hard boxy lines. While clean, this geometric harshness can subconscious signal tension in our brains.',
-      'At Terra Interiors, we draw inspiration from nature’s curves—the sweeping contours of river stones, rolling sand dunes, and unfurling leaves. Integrating gentle archways and rounded furniture softens visual tension.',
+      'At Cozy Retreat, we draw inspiration from nature’s curves—the sweeping contours of river stones, rolling sand dunes, and unfurling leaves. Integrating gentle archways and rounded furniture softens visual tension.',
       'When choosing key pieces, consider a sofa with an organic curved backrest paired with a honed travertine coffee table. The resulting flow feels intuitive and welcoming.'
     ],
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBcln41fyKhfdGkPLmsYfWJ6LL85EsL8oz4JmeDty-6aT_W66qvaA0IK_cHpz0w9Qj7nsI8Tiz760LvSgzs4sPPtembHSDN2ZiOqcWatVfWRZno0L3Kv1z2CRQbTaDs7zmhtYUS2tQpMK7IfMeSdLDM2IB6D1KoIvvdksRBS7kl3dLGH3lY1P04Kn8Ov23D_goJGPY--0Lz9flhZCGDs9OpIEueGkpVv5vqKLjnGp0waEaer6HM5YQX',
+    image: '/images/ooty_cozy_retreat_villa_view.png',
     author: 'Marisa'
   },
   {
@@ -435,7 +438,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       'Color is not merely aesthetic—it is a physiological experience. Bright stark whites bounce harsh light, whereas warm ivory and subtle sage plasters absorb glare and soothe the optical nerves.',
       'By pairing natural linen curtains that filter sunlight with raw wood textures, a home becomes a living canvas that changes gracefully throughout the day.'
     ],
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCnzwqQ2vaojBTJU-7Hv2B2vgJUo4AXix08BrOjBicz8Kdy4IdE3onow1EwbCZzaTuyUGM79aFncc_5xFsKFsMqE7gVhCn8vr4L-YOqSvbmKPz1FKPW0EoSszMXkVevntvCUiM93RRgg5udUdnpwSuCDhZN2LmUrx1g2ahJH_CgkxgsMnouW9pmIcz1bpWbJd06ge93FZxgVFnmVrKbsfimGc3zyULHhEW8-oPQEpqzQTpmvpouV6NL',
+    image: '/images/ooty_cozy_retreat_family_hallview.png',
     author: 'Marisa'
   }
 ];

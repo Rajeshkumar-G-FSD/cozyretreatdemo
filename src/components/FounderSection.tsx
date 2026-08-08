@@ -28,7 +28,7 @@ export const FounderSection: React.FC = () => {
             <div className="overflow-hidden rounded-[160px] h-[380px] sm:h-[460px] border-4 border-[#F8F3EA] shadow-xl bg-[#e3dcd4]">
               <img
                 src={FOUNDER_DATA.imageMain}
-                alt="Marisa, Founder of Terra Interiors"
+                alt="Marisa, Founder of Cozy Retreat"
                 className="w-full h-full object-cover object-center"
                 referrerPolicy="no-referrer"
               />
@@ -53,7 +53,7 @@ export const FounderSection: React.FC = () => {
             Rooted in nature.
           </h2>
           <p className="text-[#504539] mb-4 leading-relaxed font-sans text-xs sm:text-sm font-normal">
-            Hi, I'm Marisa. Terra Interiors was born from my love of natural materials, mindful living, and the belief that our homes should support our well-being.
+            Hi, I'm Marisa. Cozy Retreat was born from my love of natural materials, mindful living, and the belief that our homes should support our well-being.
           </p>
           <p className="text-[#504539] mb-8 leading-relaxed font-sans text-xs sm:text-sm font-normal">
             Every project is a collaboration. I take the time to understand your story, your needs, and your lifestyle to create spaces that are as beautiful as they are meaningful.

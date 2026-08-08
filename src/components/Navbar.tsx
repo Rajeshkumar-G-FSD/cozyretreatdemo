@@ -45,10 +45,10 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation }) => {
           </svg>
           <div className="flex flex-col">
             <span className="font-serif text-2xl font-normal tracking-tight text-[#201b16] leading-none">
-              terra
+              cozy
             </span>
             <span className="text-[9px] font-sans tracking-[0.3em] uppercase text-[#201b16] font-medium mt-0.5">
-              interiors
+              retreat
             </span>
           </div>
         </a>
