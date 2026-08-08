@@ -50,6 +50,10 @@
   background-repeat: no-repeat;
 }
 
+#hero img {
+  will-change: transform, opacity;
+}
+
 /* Custom scrollbar styling for high-end feel */
 ::-webkit-scrollbar {
   width: 8px;
