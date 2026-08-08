@@ -1,6 +1,5 @@
 import React from 'react';
-import { HERO_IMAGE } from '../data/mockData';
-import { ArrowRight, Sparkles } from 'lucide-react';
+import heroBgImage from '../assets/images/hero_background_interior_1786185981337.jpg';
 
 interface HeroProps {
   onExploreWork: () => void;
@@ -8,91 +7,69 @@ interface HeroProps {
   onBookConsultation: () => void;
 }
 
-export const Hero: React.FC<HeroProps> = ({ onExploreWork, onOpenQuiz, onBookConsultation }) => {
+export const Hero: React.FC<HeroProps> = ({ onExploreWork }) => {
   return (
-    <section id="hero" className="relative pt-8 pb-20 md:pt-14 md:pb-28 px-6 max-w-[1440px] mx-auto flex flex-col md:flex-row items-center justify-between gap-12">
-      {/* Left Content */}
-      <div className="md:w-1/2 z-10 max-w-xl">
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#5e6540]/10 text-[#5e6540] mb-6">
-          <span className="w-2 h-2 rounded-full bg-[#5e6540] animate-pulse"></span>
-          <p className="text-[11px] font-bold tracking-[0.25em] uppercase">
-            Organic spaces. Inspired living.
-          </p>
-        </div>
-
-        <h1 className="text-5xl sm:text-6xl lg:text-7xl font-serif text-[#201b16] mb-6 leading-[1.08] tracking-tight">
-          Beautiful interiors<br />
-          that <span class="italic text-[#5e6540] font-serif">restore</span><br />
-          and <span class="italic text-[#5e6540] font-serif">inspire.</span>
-        </h1>
-
-        <p className="text-base sm:text-lg text-[#504539] mb-8 leading-relaxed max-w-md font-sans">
-          We design wellness-inspired homes that blend natural beauty, function, and soulful living.
-        </p>
-
-        <div className="flex flex-wrap items-center gap-4">
-          <a
-            href="#projects"
-            onClick={(e) => {
-              e.preventDefault();
-              onExploreWork();
-            }}
-            className="inline-flex items-center gap-2 bg-[#5e6540] text-[#F8F3EA] px-8 py-4 rounded-full text-xs font-semibold tracking-[0.2em] uppercase hover:bg-[#464d2a] transition-all duration-300 shadow-md group"
-          >
-            <span>Explore Our Work</span>
-            <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-          </a>
-
-          <button
-            onClick={onOpenQuiz}
-            className="inline-flex items-center gap-2 border border-[#5e6540]/40 text-[#201b16] hover:bg-[#5e6540]/10 px-6 py-4 rounded-full text-xs font-semibold tracking-[0.15em] uppercase transition-all duration-300"
-          >
-            <Sparkles className="w-4 h-4 text-[#c4774f]" />
-            <span>Style Quiz</span>
-          </button>
-        </div>
-
-        {/* Highlight trust badges */}
-        <div className="mt-12 pt-8 border-t border-[#dfd9d1] grid grid-cols-3 gap-4 text-center sm:text-left">
-          <div>
-            <span className="block font-serif text-2xl font-bold text-[#5e6540]">12+</span>
-            <span className="text-[11px] font-medium uppercase tracking-wider text-[#504539]">Years Excellence</span>
-          </div>
-          <div>
-            <span className="block font-serif text-2xl font-bold text-[#5e6540]">150+</span>
-            <span className="text-[11px] font-medium uppercase tracking-wider text-[#504539]">Sanctuaries Designed</span>
-          </div>
-          <div>
-            <span className="block font-serif text-2xl font-bold text-[#5e6540]">100%</span>
-            <span className="text-[11px] font-medium uppercase tracking-wider text-[#504539]">Natural Materials</span>
-          </div>
-        </div>
-      </div>
-
-      {/* Right Image Showcase with Asymmetric Corner Radii */}
-      <div className="md:w-1/2 relative w-full flex justify-center md:justify-end">
-        {/* Soft decorative background shape */}
-        <div className="absolute -inset-4 bg-[#5e6540]/10 rounded-[100px] -z-10 blur-xl opacity-70"></div>
-
-        <div className="relative max-w-lg w-full group overflow-hidden">
+    <section id="hero" className="relative w-full overflow-hidden bg-[#F8F3EA]">
+      {/* Full-width Panoramic Hero Container */}
+      <div className="relative w-full min-h-[620px] sm:min-h-[700px] lg:min-h-[780px] flex items-center justify-start px-6 sm:px-12 md:px-20 lg:px-28 py-20 md:py-28">
+        {/* Background Interior Image */}
+        <div className="absolute inset-0 z-0">
           <img
-            src={HERO_IMAGE}
-            alt="Beautiful interior living room with organic sofa and natural stone table"
-            className="w-full h-[450px] sm:h-[540px] rounded-tl-[120px] rounded-br-[120px] object-cover shadow-xl transition-transform duration-700 group-hover:scale-105"
+            src={heroBgImage}
+            alt="Terra Interiors wellness organic living room with curved bouclé sofa and natural pottery"
+            className="w-full h-full object-cover object-center"
+            referrerPolicy="no-referrer"
           />
+          {/* Subtle light vignette gradient on the left side to ensure perfect text readability */}
+          <div className="absolute inset-0 bg-gradient-to-r from-[#F8F3EA]/80 via-[#F8F3EA]/50 to-transparent max-w-3xl pointer-events-none" />
+        </div>
 
-          {/* Floating badge on hero photo */}
-          <div className="absolute bottom-6 left-6 bg-[#F8F3EA]/95 backdrop-blur-md px-5 py-3 rounded-2xl shadow-lg border border-[#dfd9d1] flex items-center gap-3">
-            <div className="w-10 h-10 rounded-full bg-[#5e6540] flex items-center justify-center text-[#F8F3EA]">
-              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
-              </svg>
-            </div>
-            <div>
-              <p className="font-serif font-semibold text-sm text-[#201b16]">Organic Modern</p>
-              <p className="text-[10px] uppercase tracking-widest text-[#504539]">Custom Living Suite</p>
-            </div>
+        {/* Top Organic Fluid Wave Divider */}
+        <div className="absolute top-0 left-0 right-0 z-10 w-full overflow-hidden leading-none pointer-events-none">
+          <svg className="relative block w-full h-12 sm:h-16 md:h-20 lg:h-24 fill-[#F8F3EA]" viewBox="0 0 1440 90" preserveAspectRatio="none">
+            <path d="M0,0 L1440,0 L1440,25 C1250,60 950,12 680,48 C380,82 160,20 0,38 Z" />
+          </svg>
+        </div>
+
+        {/* Hero Left Overlay Content */}
+        <div className="relative z-20 max-w-xl pt-4 sm:pt-8 md:pt-12">
+          {/* Subtitle */}
+          <p className="text-[11px] sm:text-xs font-semibold tracking-[0.25em] uppercase text-[#5e6540] mb-5 sm:mb-6">
+            ORGANIC SPACES. INSPIRED LIVING.
+          </p>
+
+          {/* Main Title */}
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-serif text-[#201b16] mb-6 leading-[1.08] tracking-tight font-normal">
+            Beautiful interiors<br />
+            that <span className="italic font-serif text-[#5e6540] font-normal">restore</span><br />
+            and <span className="italic font-serif text-[#5e6540] font-normal">inspire.</span>
+          </h1>
+
+          {/* Subtext Paragraph */}
+          <p className="text-sm sm:text-base text-[#504539] mb-8 sm:mb-10 leading-relaxed max-w-sm sm:max-w-md font-sans font-normal">
+            We design wellness-inspired homes that blend natural beauty, function, and soulful living.
+          </p>
+
+          {/* Primary Action Button */}
+          <div>
+            <a
+              href="#projects"
+              onClick={(e) => {
+                e.preventDefault();
+                onExploreWork();
+              }}
+              className="inline-block bg-[#4c5432] text-[#F8F3EA] px-8 py-3.5 sm:py-4 rounded-full text-[11px] font-bold tracking-[0.2em] uppercase hover:bg-[#3d4427] transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5"
+            >
+              EXPLORE OUR WORK
+            </a>
           </div>
+        </div>
+
+        {/* Bottom Organic Fluid Wave Divider */}
+        <div className="absolute bottom-0 left-0 right-0 z-10 w-full overflow-hidden leading-none pointer-events-none">
+          <svg className="relative block w-full h-12 sm:h-16 md:h-20 lg:h-24 fill-[#F8F3EA]" viewBox="0 0 1440 90" preserveAspectRatio="none">
+            <path d="M0,90 L1440,90 L1440,40 C1120,88 780,18 420,62 C220,86 80,32 0,58 Z" />
+          </svg>
         </div>
       </div>
     </section>

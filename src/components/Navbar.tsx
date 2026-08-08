@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Menu, X, Sparkles, Calendar } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 
 interface NavbarProps {
   onOpenConsultation: (serviceId?: string) => void;
@@ -7,16 +7,17 @@ interface NavbarProps {
   activeSection?: string;
 }
 
-export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenQuiz }) => {
+export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation }) => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const navLinks = [
-    { name: 'Home', href: '#hero' },
-    { name: 'About', href: '#about' },
-    { name: 'Services', href: '#services' },
-    { name: 'Projects', href: '#projects' },
-    { name: 'Process', href: '#process' },
-    { name: 'Journal', href: '#journal' },
+    { name: 'HOME', href: '#hero' },
+    { name: 'ABOUT', href: '#about' },
+    { name: 'SERVICES', href: '#services' },
+    { name: 'PROJECTS', href: '#projects' },
+    { name: 'PROCESS', href: '#process' },
+    { name: 'JOURNAL', href: '#journal' },
+    { name: 'CONTACT', href: '#footer' },
   ];
 
   const handleScroll = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
@@ -29,32 +30,38 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenQuiz }
   };
 
   return (
-    <header className="bg-[#F8F3EA]/90 backdrop-blur-md sticky top-0 z-40 w-full border-b border-[#dfd9d1]/40 transition-all duration-300">
-      <div className="max-w-[1440px] mx-auto px-6 py-5 flex justify-between items-center">
-        {/* Brand Logo */}
+    <header className="bg-[#F8F3EA] z-50 w-full relative transition-all duration-300">
+      <div className="max-w-[1440px] mx-auto px-6 sm:px-10 py-5 flex justify-between items-center">
+        {/* Brand Logo with Olive Branch */}
         <a href="#hero" className="flex items-center gap-3 group">
-          <svg className="w-8 h-8 text-[#5e6540] transition-transform duration-300 group-hover:rotate-12" fill="currentColor" viewBox="0 0 24 24">
-            <path d="M12 2L2 22h20L12 2zm0 4.5l6.5 13h-13L12 6.5z" />
+          <svg className="w-8 h-10 text-[#5e6540]" viewBox="0 0 24 32" fill="none" stroke="currentColor" strokeWidth="1.5">
+            {/* Stem */}
+            <path d="M12 28C12 20 12 12 12 4" strokeLinecap="round" />
+            {/* Leaves */}
+            <path d="M12 22C8 20 5 16 6 12C10 13 12 17 12 22Z" fill="currentColor" fillOpacity="0.2" />
+            <path d="M12 18C16 16 19 12 18 8C14 9 12 13 12 18Z" fill="currentColor" fillOpacity="0.2" />
+            <path d="M12 13C9 11 6 7 7 3C11 4 12 8 12 13Z" fill="currentColor" fillOpacity="0.2" />
+            <path d="M12 9C15 7 17 4 16 1C13 2 12 5 12 9Z" fill="currentColor" fillOpacity="0.2" />
           </svg>
           <div className="flex flex-col">
-            <span className="font-serif text-2xl font-semibold tracking-wide text-[#201b16] leading-tight">
+            <span className="font-serif text-2xl font-normal tracking-tight text-[#201b16] leading-none">
               terra
             </span>
-            <span className="text-[10px] font-sans tracking-[0.25em] uppercase text-[#5e6540] font-semibold -mt-1">
+            <span className="text-[9px] font-sans tracking-[0.3em] uppercase text-[#201b16] font-medium mt-0.5">
               interiors
             </span>
           </div>
         </a>
 
-        {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-7 text-xs font-semibold tracking-[0.18em] uppercase text-[#504539]">
+        {/* Desktop Navigation Links */}
+        <nav className="hidden md:flex items-center gap-6 lg:gap-8 text-[11px] font-semibold tracking-[0.2em] uppercase text-[#201b16]">
           {navLinks.map((link, idx) => (
             <a
               key={link.name}
               href={link.href}
               onClick={(e) => handleScroll(e, link.href)}
               className={`hover:text-[#5e6540] transition-colors duration-200 relative py-1 ${
-                idx === 0 ? 'text-[#5e6540] font-bold after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2px] after:bg-[#5e6540]' : ''
+                idx === 0 ? 'text-[#201b16] font-bold after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[1.5px] after:bg-[#201b16]' : ''
               }`}
             >
               {link.name}
@@ -62,32 +69,23 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenQuiz }
           ))}
         </nav>
 
-        {/* Desktop CTAs */}
-        <div className="hidden lg:flex items-center gap-3">
-          <button
-            onClick={onOpenQuiz}
-            className="flex items-center gap-2 text-xs font-semibold tracking-[0.12em] uppercase text-[#5e6540] border border-[#5e6540]/30 hover:bg-[#5e6540]/10 px-4 py-2.5 rounded-full transition-all duration-200"
-          >
-            <Sparkles className="w-3.5 h-3.5 text-[#c4774f]" />
-            <span>Find Your Style</span>
-          </button>
-          
+        {/* Desktop CTA Button */}
+        <div className="hidden md:flex items-center">
           <button
             onClick={() => onOpenConsultation()}
-            className="bg-[#5e6540] text-[#F8F3EA] px-6 py-2.5 rounded-full text-xs font-semibold tracking-[0.15em] uppercase hover:bg-[#464d2a] transition-all duration-200 shadow-sm flex items-center gap-2 group"
+            className="bg-[#4c5432] text-[#F8F3EA] px-6 py-3 rounded-full text-[10px] font-bold tracking-[0.2em] uppercase hover:bg-[#3d4427] transition-all duration-300 shadow-sm"
           >
-            <Calendar className="w-3.5 h-3.5 opacity-80 group-hover:scale-110 transition-transform" />
-            <span>Book Consultation</span>
+            BOOK A CONSULTATION
           </button>
         </div>
 
-        {/* Mobile Menu Trigger */}
+        {/* Mobile Trigger */}
         <div className="flex items-center gap-2 md:hidden">
           <button
             onClick={() => onOpenConsultation()}
-            className="bg-[#5e6540] text-[#F8F3EA] px-3.5 py-2 rounded-full text-[10px] font-semibold tracking-[0.1em] uppercase"
+            className="bg-[#4c5432] text-[#F8F3EA] px-3.5 py-2 rounded-full text-[9px] font-bold tracking-[0.15em] uppercase"
           >
-            Book
+            BOOK
           </button>
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -108,32 +106,22 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenQuiz }
                 key={link.name}
                 href={link.href}
                 onClick={(e) => handleScroll(e, link.href)}
-                className="text-sm font-semibold tracking-widest uppercase text-[#201b16] hover:text-[#5e6540] py-2 border-b border-[#e3dcd4]/50"
+                className="text-xs font-semibold tracking-widest uppercase text-[#201b16] hover:text-[#5e6540] py-2 border-b border-[#e3dcd4]/50"
               >
                 {link.name}
               </a>
             ))}
           </nav>
 
-          <div className="pt-2 space-y-3">
-            <button
-              onClick={() => {
-                setMobileMenuOpen(false);
-                onOpenQuiz();
-              }}
-              className="w-full flex items-center justify-center gap-2 text-xs font-semibold tracking-widest uppercase text-[#5e6540] border border-[#5e6540] py-3 rounded-full"
-            >
-              <Sparkles className="w-4 h-4 text-[#c4774f]" />
-              <span>Take Style Quiz</span>
-            </button>
+          <div className="pt-2">
             <button
               onClick={() => {
                 setMobileMenuOpen(false);
                 onOpenConsultation();
               }}
-              className="w-full bg-[#5e6540] text-[#F8F3EA] py-3 rounded-full text-xs font-semibold tracking-widest uppercase text-center"
+              className="w-full bg-[#4c5432] text-[#F8F3EA] py-3 rounded-full text-xs font-bold tracking-widest uppercase text-center"
             >
-              Book Consultation
+              BOOK A CONSULTATION
             </button>
           </div>
         </div>
