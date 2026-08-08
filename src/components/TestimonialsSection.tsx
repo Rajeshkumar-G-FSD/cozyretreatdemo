@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { TESTIMONIALS } from '../data/mockData';
-import { ChevronLeft, ChevronRight, Quote, PlusCircle, X, Check } from 'lucide-react';
+import { ChevronLeft, ChevronRight, X, Check } from 'lucide-react';
 
 export const TestimonialsSection: React.FC = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -33,58 +33,65 @@ export const TestimonialsSection: React.FC = () => {
   };
 
   return (
-    <section className="py-24 px-6 bg-[#f0e9df] relative overflow-hidden">
-      <div className="max-w-[1200px] mx-auto text-center relative z-10">
-        <p className="text-xs font-bold tracking-[0.25em] uppercase text-[#504539] mb-4">
-          Kind Words
+    <section className="py-20 sm:py-28 px-6 bg-[#F8F3EA] relative overflow-hidden">
+      <div className="max-w-[1320px] mx-auto text-center relative z-10">
+        {/* Header */}
+        <p className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#8c7853] mb-3">
+          KIND WORDS
         </p>
-        <h2 className="text-4xl sm:text-5xl font-serif text-[#201b16] mb-16">
+        <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif text-[#201b16] mb-14 font-normal leading-tight">
           Stories from our clients.
         </h2>
 
-        <div className="flex items-center justify-between gap-4">
+        {/* Carousel Container */}
+        <div className="flex items-center justify-between gap-3 sm:gap-6">
           {/* Previous Arrow */}
           <button
             onClick={prevTestimonial}
-            className="w-12 h-12 rounded-full border border-[#5e6540]/30 flex items-center justify-center text-[#5e6540] hover:bg-[#5e6540] hover:text-[#F8F3EA] transition-colors shrink-0 shadow-sm"
+            className="w-10 h-10 sm:w-11 sm:h-11 rounded-full border border-[#d6cebf] flex items-center justify-center text-[#201b16] hover:bg-[#4c5432] hover:text-[#F8F3EA] transition-colors shrink-0 bg-[#F8F3EA]"
             aria-label="Previous story"
           >
-            <ChevronLeft className="w-6 h-6" />
+            <ChevronLeft className="w-5 h-5" />
           </button>
 
-          {/* Desktop 3-Card Grid or Mobile Single-Card View */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 px-2 sm:px-8 w-full">
+          {/* 3 Testimonials Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 w-full">
             {TESTIMONIALS.map((testimonial, idx) => {
-              // Highlight selected or show all on desktop
               const isFocused = idx === currentIndex;
               return (
                 <div
                   key={testimonial.id}
-                  className={`text-left bg-[#F8F3EA] p-8 rounded-2xl shadow-sm border border-[#dfd9d1]/60 flex flex-col justify-between transition-all duration-300 ${
-                    isFocused ? 'ring-2 ring-[#5e6540]' : 'opacity-90'
-                  } ${idx !== currentIndex ? 'hidden md:flex' : 'flex'}`}
+                  className={`text-left bg-[#F8F3EA] p-6 sm:p-8 rounded-2xl flex flex-col justify-between transition-all duration-300 relative border border-[#e8e1d5] ${
+                    idx !== currentIndex ? 'hidden md:flex' : 'flex'
+                  } ${isFocused ? 'shadow-sm' : ''}`}
                 >
                   <div>
-                    <Quote className="w-10 h-10 text-[#5e6540]/20 mb-2" />
-                    <p className="text-sm sm:text-base text-[#504539] italic font-serif leading-relaxed mb-6">
+                    {/* Double Quote Mark */}
+                    <div className="font-serif text-3xl sm:text-4xl text-[#5e6540] font-normal leading-none mb-3">
+                      “ “
+                    </div>
+                    {/* Quote text */}
+                    <p className="text-xs sm:text-sm text-[#201b16] font-sans leading-relaxed mb-6 font-normal">
                       "{testimonial.quote}"
                     </p>
                   </div>
 
-                  <div className="flex items-center gap-4 pt-4 border-t border-[#dfd9d1]/40">
-                    <img
-                      src={testimonial.avatar}
-                      alt={testimonial.name}
-                      className="w-12 h-12 rounded-full object-cover border border-[#5e6540]"
-                    />
+                  {/* Author info */}
+                  <div className="flex items-center justify-between pt-4 border-t border-[#e2dacd]">
                     <div>
-                      <p className="font-bold text-xs tracking-[0.2em] uppercase text-[#201b16]">
+                      <p className="font-bold text-xs tracking-[0.15em] uppercase text-[#201b16]">
                         — {testimonial.name}
                       </p>
-                      <p className="text-xs text-[#504539] font-sans">
+                      <p className="text-xs text-[#504539] font-sans font-normal mt-0.5">
                         {testimonial.location}
                       </p>
                     </div>
+                    <img
+                      src={testimonial.avatar}
+                      alt={testimonial.name}
+                      className="w-10 h-10 sm:w-11 sm:h-11 rounded-full object-cover"
+                      referrerPolicy="no-referrer"
+                    />
                   </div>
                 </div>
               );
@@ -94,21 +101,10 @@ export const TestimonialsSection: React.FC = () => {
           {/* Next Arrow */}
           <button
             onClick={nextTestimonial}
-            className="w-12 h-12 rounded-full border border-[#5e6540]/30 flex items-center justify-center text-[#5e6540] hover:bg-[#5e6540] hover:text-[#F8F3EA] transition-colors shrink-0 shadow-sm"
+            className="w-10 h-10 sm:w-11 sm:h-11 rounded-full border border-[#d6cebf] flex items-center justify-center text-[#201b16] hover:bg-[#4c5432] hover:text-[#F8F3EA] transition-colors shrink-0 bg-[#F8F3EA]"
             aria-label="Next story"
           >
-            <ChevronRight className="w-6 h-6" />
-          </button>
-        </div>
-
-        {/* Leave a review prompt button */}
-        <div className="mt-12">
-          <button
-            onClick={() => setShowReviewModal(true)}
-            className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#5e6540] hover:underline"
-          >
-            <PlusCircle className="w-4 h-4 text-[#c4774f]" />
-            <span>Are you a client? Share your story</span>
+            <ChevronRight className="w-5 h-5" />
           </button>
         </div>
       </div>
@@ -126,7 +122,7 @@ export const TestimonialsSection: React.FC = () => {
 
             {submittedReview ? (
               <div className="text-center py-8 space-y-4">
-                <div className="w-16 h-16 bg-[#5e6540] text-[#F8F3EA] rounded-full flex items-center justify-center mx-auto">
+                <div className="w-16 h-16 bg-[#4c5432] text-[#F8F3EA] rounded-full flex items-center justify-center mx-auto">
                   <Check className="w-8 h-8" />
                 </div>
                 <h3 className="font-serif text-2xl font-bold text-[#201b16]">Thank You!</h3>
@@ -180,7 +176,7 @@ export const TestimonialsSection: React.FC = () => {
 
                 <button
                   type="submit"
-                  className="w-full bg-[#5e6540] text-[#F8F3EA] py-3.5 rounded-full text-xs font-semibold tracking-widest uppercase hover:bg-[#464d2a] transition-colors mt-2"
+                  className="w-full bg-[#4c5432] text-[#F8F3EA] py-3.5 rounded-full text-xs font-bold tracking-widest uppercase hover:bg-[#3d4427] transition-colors mt-2"
                 >
                   Submit Story
                 </button>
@@ -192,3 +188,4 @@ export const TestimonialsSection: React.FC = () => {
     </section>
   );
 };
+

@@ -1,5 +1,4 @@
 import React from 'react';
-import { Calendar } from 'lucide-react';
 
 interface CTASectionProps {
   onBookConsultation: () => void;
@@ -7,39 +6,51 @@ interface CTASectionProps {
 
 export const CTASection: React.FC<CTASectionProps> = ({ onBookConsultation }) => {
   return (
-    <section className="py-24 px-6 max-w-[1440px] mx-auto relative">
-      <div className="bg-[#5e6540] rounded-[60px] sm:rounded-[80px] p-10 sm:p-16 md:p-24 flex flex-col md:flex-row items-center justify-between relative overflow-hidden shadow-2xl">
-        {/* Subtle texture background image overlay */}
-        <div className="absolute top-0 left-0 w-full h-full opacity-30 mix-blend-overlay pointer-events-none">
-          <img
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAjMxNT4k7U6wqcITSKuCN9BPgc4eLeKPwEPO46dH4CO9C6FVhdjiX9WrTdbIHh1pxVy6QXgVIbUuUeGnueQ2xJO2ygvvO5Drg3BvyPDRidN37ULbYI_2-YtlI7YYusxONCeDJpSV-_lRAZSfqj0zHnLJf6PYpBlz4Q9JHPCLe2TAl5SrK1UZKLRkDMPKXY3QOca_rwDi4IzfcwqLRaY1HdpmaaTf07aP2R5HoLunL0EDpgKStBEz_"
-            alt="Texture background"
-            className="w-full h-full object-cover"
-          />
+    <section className="py-12 sm:py-20 px-6 max-w-[1320px] mx-auto relative">
+      <div className="bg-[#4c5432] rounded-3xl p-6 sm:p-10 md:p-12 flex flex-col md:flex-row items-center justify-between relative overflow-hidden shadow-xl gap-8">
+        {/* Left Side: Circular Image of Pottery/Decor */}
+        <div className="flex items-center gap-6 z-10 w-full md:w-auto">
+          <div className="w-28 h-28 sm:w-36 sm:h-36 rounded-2xl overflow-hidden shrink-0 border-2 border-[#69724a]">
+            <img
+              src="https://images.unsplash.com/photo-1616046229478-9901c5536a45?auto=format&fit=crop&w=600&q=80"
+              alt="Ceramics and wooden decor"
+              className="w-full h-full object-cover"
+              referrerPolicy="no-referrer"
+            />
+          </div>
+
+          {/* Center Text Area */}
+          <div>
+            <p className="text-[10px] sm:text-[11px] font-bold tracking-[0.25em] uppercase mb-2 text-[#c4bba8]">
+              READY TO BEGIN?
+            </p>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif leading-tight text-[#F8F3EA] font-normal">
+              Let's create a space<br />
+              that feels like <span className="italic font-serif text-[#F8F3EA]">you.</span>
+            </h2>
+          </div>
         </div>
 
-        {/* Text Area */}
-        <div className="relative z-10 text-[#F8F3EA] md:w-1/2 mb-8 md:mb-0 text-center md:text-left">
-          <p className="text-xs font-bold tracking-[0.25em] uppercase mb-4 text-[#dae2b4]">
-            Ready to begin?
-          </p>
-          <h2 className="text-4xl sm:text-5xl lg:text-6xl font-serif leading-tight">
-            Let's create a space<br />
-            that feels like <span className="italic text-[#dae2b4]">you.</span>
-          </h2>
-        </div>
-
-        {/* Button */}
-        <div className="relative z-10">
+        {/* Right Side: CTA Button and Botanical Graphic */}
+        <div className="relative z-10 flex items-center justify-center md:justify-end w-full md:w-auto shrink-0">
           <button
             onClick={onBookConsultation}
-            className="inline-flex items-center gap-3 bg-[#F8F3EA] text-[#5e6540] px-8 py-5 rounded-full text-xs font-semibold tracking-[0.2em] uppercase hover:bg-[#fff] hover:scale-105 transition-all duration-300 shadow-lg"
+            className="bg-[#F8F3EA] text-[#201b16] px-7 py-3.5 sm:py-4 rounded-full text-[10px] sm:text-[11px] font-bold tracking-[0.2em] uppercase hover:bg-[#ffffff] transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5"
           >
-            <Calendar className="w-4 h-4 text-[#5e6540]" />
-            <span>Book Your Consultation</span>
+            BOOK YOUR CONSULTATION
           </button>
+        </div>
+
+        {/* Right Botanical Line Art Overlay */}
+        <div className="absolute right-0 bottom-0 w-36 h-36 pointer-events-none opacity-25 text-[#e0d6c3]">
+          <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="1">
+            <path d="M10 90 C30 60 50 30 90 10" strokeLinecap="round" />
+            <path d="M30 60 C20 50 15 35 25 25 C35 35 30 50 30 60Z" fill="currentColor" fillOpacity="0.1" />
+            <path d="M50 40 C40 30 35 15 45 5 C55 15 50 30 50 40Z" fill="currentColor" fillOpacity="0.1" />
+          </svg>
         </div>
       </div>
     </section>
   );
 };
+
