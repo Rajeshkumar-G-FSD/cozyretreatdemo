@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { FOUNDER_DATA } from '../data/mockData';
 import { ArrowRight, Leaf, CheckCircle2, X } from 'lucide-react';
+import { AnimatedEyebrow, AnimatedTitle, AnimatedParagraph } from './AnimatedHeading';
 
 export const FounderSection: React.FC = () => {
   const [showBioModal, setShowBioModal] = useState(false);
@@ -45,19 +46,19 @@ export const FounderSection: React.FC = () => {
 
         {/* Center Column: Bio Text */}
         <div className="lg:col-span-4 max-w-lg">
-          <p className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#8c7853] mb-3">
+          <AnimatedEyebrow className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#8c7853] mb-3">
             MEET THE FOUNDER
-          </p>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-serif text-[#201b16] mb-6 leading-[1.12] font-normal">
+          </AnimatedEyebrow>
+          <AnimatedTitle className="text-3xl sm:text-4xl lg:text-5xl font-serif text-[#201b16] mb-6 leading-[1.12] font-normal">
             Designing with intention.<br />
             Rooted in nature.
-          </h2>
-          <p className="text-[#504539] mb-4 leading-relaxed font-sans text-xs sm:text-sm font-normal">
+          </AnimatedTitle>
+          <AnimatedParagraph className="text-[#504539] mb-4 leading-relaxed font-sans text-xs sm:text-sm font-normal">
             Hi, I'm Marisa. Cozy Retreat was born from my love of natural materials, mindful living, and the belief that our homes should support our well-being.
-          </p>
-          <p className="text-[#504539] mb-8 leading-relaxed font-sans text-xs sm:text-sm font-normal">
+          </AnimatedParagraph>
+          <AnimatedParagraph className="text-[#504539] mb-8 leading-relaxed font-sans text-xs sm:text-sm font-normal" startDelay={0.15}>
             Every project is a collaboration. I take the time to understand your story, your needs, and your lifestyle to create spaces that are as beautiful as they are meaningful.
-          </p>
+          </AnimatedParagraph>
 
           <button
             onClick={() => setShowBioModal(true)}

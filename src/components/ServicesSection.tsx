@@ -2,6 +2,7 @@ import React from 'react';
 import { Service } from '../types';
 import { SERVICES } from '../data/mockData';
 import { ArrowRight, Armchair } from 'lucide-react';
+import { AnimatedEyebrow, AnimatedTitle } from './AnimatedHeading';
 
 interface ServicesSectionProps {
   onSelectService: (service: Service) => void;
@@ -53,13 +54,13 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
       </div>
 
       <div className="max-w-[1320px] mx-auto text-center mb-16 relative z-10">
-        <p className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#8c7853] mb-3">
+        <AnimatedEyebrow className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#8c7853] mb-3">
           WHAT WE DO
-        </p>
-        <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif text-[#201b16] leading-tight font-normal">
+        </AnimatedEyebrow>
+        <AnimatedTitle className="text-3xl sm:text-4xl md:text-5xl font-serif text-[#201b16] leading-tight font-normal">
           Thoughtful design for<br />
           how <span className="italic font-serif text-[#5e6540]">you live.</span>
-        </h2>
+        </AnimatedTitle>
       </div>
 
       <div className="max-w-[1320px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 relative z-10">

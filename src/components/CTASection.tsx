@@ -1,4 +1,5 @@
 import React from 'react';
+import { AnimatedEyebrow, AnimatedTitle } from './AnimatedHeading';
 
 interface CTASectionProps {
   onBookConsultation: () => void;
@@ -21,13 +22,13 @@ export const CTASection: React.FC<CTASectionProps> = ({ onBookConsultation }) =>
 
           {/* Center Text Area */}
           <div>
-            <p className="text-[10px] sm:text-[11px] font-bold tracking-[0.25em] uppercase mb-2 text-[#c4bba8]">
+            <AnimatedEyebrow className="text-[10px] sm:text-[11px] font-bold tracking-[0.25em] uppercase mb-2 text-[#c4bba8]">
               READY TO BEGIN?
-            </p>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif leading-tight text-[#F8F3EA] font-normal">
+            </AnimatedEyebrow>
+            <AnimatedTitle className="text-2xl sm:text-3xl md:text-4xl font-serif leading-tight text-[#F8F3EA] font-normal">
               Let's create a space<br />
               that feels like <span className="italic font-serif text-[#F8F3EA]">you.</span>
-            </h2>
+            </AnimatedTitle>
           </div>
         </div>
 

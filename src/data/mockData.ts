@@ -1,6 +1,109 @@
-import { Service, Project, Testimonial, ProcessStep, StyleQuizQuestion, StyleResult, JournalArticle, FacilityCategory } from '../types';
+import { Service, Project, Testimonial, ProcessStep, StyleQuizQuestion, StyleResult, JournalArticle, FacilityCategory, RoomCategory, FAQItem } from '../types';
 
 export const HERO_IMAGE = '/images/ooty_cozy_retreat_villa_view.png';
+
+// Core facts about the property — used across the About & FAQ sections
+export const PROPERTY_INFO = {
+  established: '2023',
+  landmark: 'Selas Road, Palada, Ketti',
+  phone: '+91 81231 66528',
+  paymentMethods: ['Cash', 'UPI'],
+};
+
+export const ROOM_CATEGORIES: RoomCategory[] = [
+  {
+    id: 'deluxe',
+    name: 'Deluxe Rooms',
+    description: 'Spacious and elegantly furnished — ideal for solo travelers and couples.',
+    iconName: 'deluxe',
+  },
+  {
+    id: 'executive',
+    name: 'Executive Suites',
+    description: 'A private work area and thoughtful extras, suited to business travelers.',
+    iconName: 'executive',
+  },
+  {
+    id: 'family',
+    name: 'Family Suites',
+    description: 'Interconnected rooms with ample space and kid-friendly amenities.',
+    iconName: 'family',
+  },
+  {
+    id: 'villas',
+    name: 'Luxury Villas',
+    description: 'Garden views and exclusive extras, for the ultimate indulgence.',
+    iconName: 'villa',
+  },
+];
+
+export const FAQ_ITEMS: FAQItem[] = [
+  {
+    id: 'checkin-checkout',
+    question: 'What are the check-in and check-out times?',
+    answer: 'Check-in is at 2:00 PM and check-out is at 11:00 AM.',
+  },
+  {
+    id: 'landmark',
+    question: 'What is the nearest landmark to Cozy Retreat?',
+    answer: 'Cozy Retreat sits near Selas Road in Palada, Ketti, Udagamandalam (Ooty).',
+  },
+  {
+    id: 'amenities',
+    question: 'What amenities are offered?',
+    answer: 'Guests have access to amenities such as WiFi, Meals Available, Kids Toys, and Group Friendly spaces — see the Facilities section above for the full list included with every room.',
+  },
+  {
+    id: 'services',
+    question: 'What services are available?',
+    answer: 'Cozy Retreat offers services including Wake-Up Calls, Safari Assistance, Caretaker support, Laundry Service, and Daily Housekeeping.',
+  },
+  {
+    id: 'payment',
+    question: 'What forms of payment does the property accept?',
+    answer: 'We accept Cash and UPI.',
+  },
+  {
+    id: 'booking-amendment',
+    question: 'Can I amend my booking?',
+    answer: 'If you have already booked a stay, please get in touch with us directly so we can check whether an amendment is possible.',
+  },
+  {
+    id: 'transfers',
+    question: 'What transfer facilities are offered?',
+    answer: 'We offer Airport Transfer, Railway Station Transfer, Bus Station Transfers, and general pickup & drop assistance.',
+  },
+  {
+    id: 'room-service',
+    question: 'Can I request room service?',
+    answer: 'Yes — Cozy Retreat offers room service throughout your stay.',
+  },
+  {
+    id: 'dine-in',
+    question: 'Is there a dine-in area?',
+    answer: 'Yes, Cozy Retreat has a dedicated dining area where guests can enjoy their meals.',
+  },
+  {
+    id: 'families',
+    question: 'Is Cozy Retreat suitable for families?',
+    answer: 'Yes — with family suites, kid-friendly amenities, and a safe, comfortable environment, Cozy Retreat is well suited to family stays.',
+  },
+  {
+    id: 'documents',
+    question: 'Do I need to bring any documents at check-in?',
+    answer: 'Yes, please bring a valid copy of your ID proof at check-in — this keeps a record and helps us keep the property safe for all guests.',
+  },
+  {
+    id: 'hygiene',
+    question: 'How does Cozy Retreat ensure cleanliness and hygiene?',
+    answer: 'Cleanliness is a top priority — we maintain rigorous cleaning protocols across guest rooms, common areas, and dining spaces to keep every stay safe and comfortable.',
+  },
+  {
+    id: 'contact',
+    question: 'How can I contact Cozy Retreat?',
+    answer: `You can reach us at ${PROPERTY_INFO.phone} for bookings and enquiries.`,
+  },
+];
 
 // Common facilities & amenities available across every room at the Ooty retreat villa
 export const FACILITY_CATEGORIES: FacilityCategory[] = [
@@ -333,31 +436,203 @@ export const PROCESS_STEPS: ProcessStep[] = [
   }
 ];
 
+// Real guest reviews, sourced from Google Reviews (duplicates removed)
 export const TESTIMONIALS: Testimonial[] = [
   {
-    id: 'jessica-t',
-    quote: 'Marisa completely transformed our home into a peaceful retreat. She listened so deeply and brought beauty to every little detail.',
-    name: 'JESSICA T.',
-    location: 'Austin, Texas',
-    avatar: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCTad18_h9zFJaizxF_bSiGj49qdtV6DrPzbRwdwveq8mlFjcr6E02IogH_mkgpLDiRXG-OVRNIK3-v8_qf6Zk8PPiNenff1cjDg34ELwlNaaSUVG6GGvbrZQIqtmxmfar8ppr_SOrIDdI3GRWYFw4j2o87jS9AFI0F7sqlEPm8CMRbnz4MWFD6LMlERRPpGr7dbVXkvOTOpHiDpmwzFCoS87Oi0uP3vVbdh0Q8XvlxjoQjxvzK5ZOg',
-    projectTitle: 'Sagewood Residence'
+    id: 'vivek',
+    quote: "Cozy Retreat is truly a gem for anyone looking for a comfortable getaway. The ambiance is warm and inviting, making it feel like a home away from home. The rooms are spacious and well-furnished, ensuring a relaxing stay. The staff is attentive and friendly, always ready to assist with any requests. If you're seeking a peaceful escape, Cozy Retreat is the perfect choice! Highly recommended!",
+    name: 'Vivek',
+    location: 'Stayed at Cozy Retreat, Ooty',
+    avatar: 'V',
+    rating: 5,
+    date: '02 Jul 2026',
+    tags: ['Comfortable place'],
+    source: 'google',
   },
   {
-    id: 'daniel-kyle',
-    quote: 'The process was seamless and so enjoyable. Our space feels elevated, calm, and truly ours.',
-    name: 'DANIEL & KYLE',
-    location: 'Seattle, Washington',
-    avatar: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDgkfe12NLRUPLl2_f2cvElDepMW3HOd2kR2GHw1QclEmX46BOHBMfen9VZoPnwxkqhqcmn0stw6Q9LzVumzwGIRwg10IJZLUGC2_m40AvpPBtAlQfPmKR5ktDu7JD47V75QJkjt2PJTs3muUs9DIVSe0a0l6yb1PA3EFoR5_fdzJmYBDVwB3gL7ocGQdlc6rKwVt8alEFkPyJxibogCx71BpJq8aCv1NTVy_lWanV4hZsdlQPaqlGy',
-    projectTitle: 'Mossy Glen Kitchen'
+    id: 'sunil',
+    quote: 'Fine property. Amazing view and homely food, such a pleasant stay. Very peaceful and silent place to explore.',
+    name: 'Sunil',
+    location: 'Stayed at Cozy Retreat, Ooty',
+    avatar: 'S',
+    rating: 5,
+    date: '17 Feb 2026',
+    tags: ['Good staff', 'Excellent property', 'Clean rooms', 'Easy booking', 'Good vibes', 'Great location'],
+    source: 'google',
   },
   {
-    id: 'michelle-r',
-    quote: 'Cozy Retreat exceeded every expectation. Thoughtful, professional, and incredibly talented.',
-    name: 'MICHELLE R.',
-    location: 'Napa Valley, California',
-    avatar: 'https://lh3.googleusercontent.com/aida-public/AB6AXuA6duG2FMrSwTjPVJ9GuX3naCEw19Eru_cF9JPpFOtt4Uo8sIYqJj3hfEmgAPWT6VR3sEpga3VdPkaG6DCd7dXPkSiO77FvDcf3xWo5mx0q8lCJesXwEpe9ZFXGRY7j3oMwXSFtOIcSCB_IhbP2xMN4V9VoLFSa7QDa2v4IcbwDjU2r03pDhHg5sVK3nxbQgaxI2xZAgUpelwzyqOLnN3lVITcob01GxX2GKfFlI7W5mk5HhYK4XjbM',
-    projectTitle: 'Willow Creek Retreat'
-  }
+    id: 'vijay-vijay',
+    quote: 'Such a wonderful property with amazing view. Food was so homely, rooms so tidy and clean, such a wonderful stay.',
+    name: 'Vijay Vijay',
+    location: 'Stayed at Cozy Retreat, Ooty',
+    avatar: 'V',
+    rating: 5,
+    date: '16 Feb 2026',
+    tags: ['Clean rooms', 'Fresh food', 'Budget friendly', 'Group offers'],
+    source: 'google',
+  },
+  {
+    id: 'viven-smith',
+    quote: "Cozy Retreat is truly a gem! The location is absolutely perfect, allowing easy access to local attractions while providing a serene atmosphere. The property itself is excellent, featuring well-appointed rooms and beautiful surroundings. The staff are friendly and attentive, making you feel right at home. Overall, it's a comfortable place that guarantees a delightful stay. Highly recommended!",
+    name: 'Viven Smith',
+    location: 'Stayed at Cozy Retreat, Ooty',
+    avatar: 'V',
+    rating: 5,
+    date: '16 Feb 2026',
+    tags: ['Good staff', 'Excellent property', 'Comfortable place', 'Great location'],
+    source: 'google',
+  },
+  {
+    id: 'hemalatha-r',
+    quote: "Cozy Retreat is an absolute gem! The good vibes and welcoming atmosphere instantly put me at ease. It's a comfortable place that caters to every budget, making it accessible for everyone. The location is perfect, close to local attractions, and the multi-language support is a thoughtful touch. Group offers make it even better for friends or family trips! The property is excellent; the lobby is tidy, and the authentic meals are simply delightful. I had a relaxing stay and would highly recommend Cozy Retreat to anyone looking.",
+    name: 'Hemalatha R',
+    location: 'Stayed at Cozy Retreat, Ooty',
+    avatar: 'H',
+    rating: 5,
+    date: '16 Feb 2026',
+    tags: ['Relaxing stay', 'Excellent property', 'Tidy lobby', 'Multi-language support', 'Authentic meals', 'Great location'],
+    source: 'google',
+  },
+  {
+    id: 'vigneshwar',
+    quote: 'I had an amazing experience at Cozy Retreat! The room was cozy and clean. The staff were friendly and helpful. I loved the beautiful view from my window. The breakfast was delicious, with many choices. It felt like a home away from home. I enjoyed relaxing and exploring the area. I will definitely come back again! Highly recommend Cozy Retreat for a great stay!',
+    name: 'Vigneshwar',
+    location: 'Stayed at Cozy Retreat, Ooty',
+    avatar: 'V',
+    rating: 5,
+    date: '16 Feb 2026',
+    tags: ['Amazing experience'],
+    source: 'google',
+  },
+  {
+    id: 'karthick',
+    quote: 'I had a wonderful stay at Cozy Retreat! The property is excellent, with beautiful surroundings and a welcoming atmosphere. The rooms are large and comfortable, making it easy to relax after a long day. Booking was quick and easy, which I really appreciated. Overall, Cozy Retreat is a fantastic choice for anyone looking for a pleasant getaway! Highly recommend!',
+    name: 'Karthick',
+    location: 'Stayed at Cozy Retreat, Ooty',
+    avatar: 'K',
+    rating: 5,
+    date: '16 Feb 2026',
+    tags: ['Excellent property', 'Large rooms', 'Easy booking', 'Quick booking'],
+    source: 'google',
+  },
+  {
+    id: 'gopi',
+    quote: 'Very nice property to enjoy with a group, had such a wonderful stay. All the services were top notch. Highly recommended.',
+    name: 'Gopi',
+    location: 'Stayed at Cozy Retreat, Ooty',
+    avatar: 'G',
+    rating: 4,
+    date: '06 Feb 2026',
+    source: 'google',
+  },
+  {
+    id: 'regina',
+    quote: 'I had a great time at Cozy Retreat. The place is very easy to find and has a fantastic location. The staff is warm and welcoming, making me feel at home. The property itself is excellent, with clean rooms that are comfortable and cozy. Overall, my stay was wonderful, and I highly recommend it for anyone looking for leisure stays!',
+    name: 'Regina',
+    location: 'Stayed at Cozy Retreat, Ooty',
+    avatar: 'R',
+    rating: 5,
+    date: '05 Feb 2026',
+    tags: ['Good staff', 'Excellent property', 'Clean rooms', 'Warm & welcoming', 'Great location', 'Easily accessible'],
+    source: 'google',
+  },
+  {
+    id: 'puppy-lallu',
+    quote: 'Very nice property with amazing view, staff are so helpful. Food was delicious, such a wonderful experience. Our whole family enjoyed a lot.',
+    name: 'Puppy Lallu',
+    location: 'Stayed at Cozy Retreat, Ooty',
+    avatar: 'P',
+    rating: 5,
+    date: '11 Feb 2026',
+    tags: ['Relaxing stay', 'Excellent property', 'Quick booking', 'Easy reservations', 'Comfortable place', 'Group offers'],
+    source: 'google',
+  },
+  {
+    id: 'selvi-seba',
+    quote: 'My stay at Cozy Retreat was simply delightful! The property is immaculate, exuding warmth and charm. Each meal was a culinary delight, featuring fresh ingredients that tantalized my taste buds. The atmosphere was tranquil, making for a truly relaxing getaway. The staff were welcoming and attentive, ensuring every moment was enjoyable. Highly recommend!',
+    name: 'Selvi Seba',
+    location: 'Stayed at Cozy Retreat, Ooty',
+    avatar: 'S',
+    rating: 5,
+    date: '11 Feb 2026',
+    tags: ['Relaxing stay', 'Excellent property', 'Tasty food', 'Fresh food', 'Warm & welcoming'],
+    source: 'google',
+  },
+  {
+    id: 'james-karthi',
+    quote: "I recently stayed at Cozy Retreat and it was a fantastic experience! The rooms were impeccably clean and well-maintained, ensuring a comfortable stay. The lobby was tidy and welcoming, setting the perfect mood upon arrival. Plus, it's incredibly budget-friendly with great offers for groups! Ideal for families or friends looking to unwind without breaking the bank. Highly recommend!",
+    name: 'James Karthi',
+    location: 'Stayed at Cozy Retreat, Ooty',
+    avatar: 'J',
+    rating: 5,
+    date: '04 Feb 2026',
+    tags: ['Clean rooms', 'Tidy lobby', 'Budget friendly', 'Group offers'],
+    source: 'google',
+  },
+  {
+    id: 'esther-baby-esther',
+    quote: 'I had an excellent stay at Cozy Retreat! The lobby is very tidy and welcoming. My room was clean and comfortable, perfect for relaxing. The staff were nice and always ready to help. I felt at home here. I highly recommend Cozy Retreat for anyone looking for a great place to relax!',
+    name: 'Esther Baby Esther',
+    location: 'Stayed at Cozy Retreat, Ooty',
+    avatar: 'E',
+    rating: 5,
+    date: '04 Feb 2026',
+    tags: ['Relaxing stay', 'Nice staff', 'Clean rooms', 'Tidy lobby'],
+    source: 'google',
+  },
+  {
+    id: 'roselin-wesly',
+    quote: 'My stay at Cozy Retreat was exceptional! The budget-friendly prices made it perfect for our group getaway. The property was immaculate, with clean rooms that offered a serene atmosphere. We enjoyed fresh, delicious food daily and the good vibes were contagious. Booking was a breeze, making our experience even more enjoyable. Highly recommend!',
+    name: 'Roselin Wesly',
+    location: 'Stayed at Cozy Retreat, Ooty',
+    avatar: 'R',
+    rating: 5,
+    date: '04 Feb 2026',
+    tags: ['Excellent property', 'Clean rooms', 'Easy booking', 'Fresh food', 'Good vibes', 'Budget friendly', 'Group offers'],
+    source: 'google',
+  },
+  {
+    id: 'sagai-pappu',
+    quote: 'I recently had the pleasure of staying at Cozy Retreat, and it was truly an excellent experience! The easy booking process made planning my trip a breeze. The multi-language support was a thoughtful touch, making communication seamless. I was impressed by the large rooms that offered ample space for relaxation. Overall, Cozy Retreat is an excellent property that I highly recommend for a perfect getaway!',
+    name: 'Sagai Pappu',
+    location: 'Stayed at Cozy Retreat, Ooty',
+    avatar: 'S',
+    rating: 5,
+    date: '04 Feb 2026',
+    tags: ['Excellent property', 'Large rooms', 'Multi-language support', 'Easy booking'],
+    source: 'google',
+  },
+  {
+    id: 'richard-marshal',
+    quote: "I had an excellent stay at Cozy Retreat! The staff was warm and welcoming, making us feel right at home. It's very family-friendly with fun activities for kids. Check-in was super fast, so we could start our vacation quickly. The atmosphere is cozy and nice. I highly recommend Cozy Retreat for a great family getaway!",
+    name: 'Richard Marshal',
+    location: 'Stayed at Cozy Retreat, Ooty',
+    avatar: 'R',
+    rating: 5,
+    date: '04 Feb 2026',
+    tags: ['Good staff', 'Fast check-in', 'Warm & welcoming', 'Family-friendly'],
+    source: 'google',
+  },
+  {
+    id: 'amenda',
+    quote: 'I had an excellent stay at Cozy Retreat! The location is fantastic, making it easy to explore the area. The wide range of facilities kept us entertained, and booking was quick and easy. Our rooms were large, clean, and very comfortable. The food was delicious, too! The management was friendly and welcoming, plus they offer great deals for groups. Highly recommend!',
+    name: 'Amenda',
+    location: 'Stayed at Cozy Retreat, Ooty',
+    avatar: 'A',
+    rating: 5,
+    date: '04 Feb 2026',
+    tags: ['Good management', 'Large rooms', 'Clean rooms', 'Easy booking', 'Warm & welcoming', 'Great location'],
+    source: 'google',
+  },
+  {
+    id: 'san-satiz',
+    quote: 'Very good property..... Staffs are very friendly.... Recommended for all.',
+    name: 'San Satiz',
+    location: 'Stayed at Cozy Retreat, Ooty',
+    avatar: 'S',
+    rating: 5,
+    source: 'google',
+  },
 ];
 
 export const STYLE_QUIZ_QUESTIONS: StyleQuizQuestion[] = [

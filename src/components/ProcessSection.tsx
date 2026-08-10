@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
 import { PROCESS_STEPS } from '../data/mockData';
 import { ProcessStep } from '../types';
-import { Eye, Clock, CheckCircle2, X } from 'lucide-react';
+import { Eye, Clock, CheckCircle2, X, Hammer } from 'lucide-react';
 import { WhyChooseUs } from './WhyChooseUs';
+import { AnimatedEyebrow, AnimatedTitle } from './AnimatedHeading';
 
 export const ProcessSection: React.FC = () => {
   const [selectedStep, setSelectedStep] = useState<ProcessStep | null>(null);
@@ -29,11 +30,7 @@ export const ProcessSection: React.FC = () => {
           </svg>
         );
       case 3: // EXECUTE
-        return (
-          <svg className="w-5 h-5 text-[#F8F3EA]" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
-            <path d="M12 22C12 17 8 13 8 8C12 9 12 13 12 17M12 17C12 13 16 9 20 8C20 13 16 17 12 22Z" strokeLinecap="round" strokeLinejoin="round" />
-          </svg>
-        );
+        return <Hammer className="w-5 h-5 text-[#F8F3EA]" strokeWidth={1.8} />;
       case 4: // ENJOY
         return (
           <svg className="w-5 h-5 text-[#F8F3EA]" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
@@ -50,18 +47,18 @@ export const ProcessSection: React.FC = () => {
       <div className="max-w-[1320px] mx-auto relative z-10">
         {/* Header */}
         <div className="text-center mb-16 sm:mb-20">
-          <p className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#8c7853] mb-3">
+          <AnimatedEyebrow className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#8c7853] mb-3">
             OUR PROCESS
-          </p>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif text-[#201b16] font-normal leading-tight">
+          </AnimatedEyebrow>
+          <AnimatedTitle className="text-3xl sm:text-4xl md:text-5xl font-serif text-[#201b16] font-normal leading-tight">
             A thoughtful process. Effortless experience.
-          </h2>
+          </AnimatedTitle>
         </div>
 
         {/* Process and Why Choose Us Container */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-stretch">
           {/* Left Column: 5 Process Steps */}
-          <div className="lg:col-span-8 relative">
+          <div className="lg:col-span-8 relative flex flex-col justify-center">
             {/* Wavy Dotted Path SVG connecting step icons */}
             <div className="hidden md:block absolute top-6 left-12 right-12 h-12 pointer-events-none -z-0">
               <svg className="w-full h-full text-[#c4bba8]" fill="none" viewBox="0 0 800 60" preserveAspectRatio="none">
@@ -96,7 +93,7 @@ export const ProcessSection: React.FC = () => {
           </div>
 
           {/* Right Column: Why Choose Us Badge */}
-          <div className="lg:col-span-4">
+          <div className="lg:col-span-4 flex items-center">
             <WhyChooseUs />
           </div>
         </div>

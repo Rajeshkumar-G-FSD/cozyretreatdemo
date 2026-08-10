@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { Send, Check, Shield, FileText } from 'lucide-react';
+import { Send, Check, Shield, FileText, MapPin } from 'lucide-react';
+import { PROPERTY_INFO } from '../data/mockData';
 
 export const Footer: React.FC<{ onOpenConsultation: () => void }> = ({ onOpenConsultation }) => {
   const [email, setEmail] = useState('');
@@ -18,9 +19,9 @@ export const Footer: React.FC<{ onOpenConsultation: () => void }> = ({ onOpenCon
 
   return (
     <footer className="bg-[#e3dcd4] mt-24 relative border-t border-[#dfd9d1]">
-      <div className="grid grid-cols-1 md:grid-cols-5 gap-10 px-6 py-20 max-w-[1440px] mx-auto relative z-10">
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-6 gap-10 px-6 py-20 max-w-[1440px] mx-auto relative z-10">
         {/* Brand Info */}
-        <div className="md:col-span-2">
+        <div className="sm:col-span-2 md:col-span-2">
           <div className="flex items-center gap-2 mb-4">
             <svg className="w-7 h-7 text-[#5e6540]" fill="currentColor" viewBox="0 0 24 24">
               <path d="M12 2L2 22h20L12 2zm0 4.5l6.5 13h-13L12 6.5z" />
@@ -87,6 +88,11 @@ export const Footer: React.FC<{ onOpenConsultation: () => void }> = ({ onOpenCon
                 5-Step Process
               </a>
             </li>
+            <li>
+              <a href="#faq" className="text-[#504539] hover:text-[#5e6540] transition-colors">
+                FAQ
+              </a>
+            </li>
           </ul>
         </div>
 
@@ -131,11 +137,34 @@ export const Footer: React.FC<{ onOpenConsultation: () => void }> = ({ onOpenCon
               </a>
             </li>
             <li>
-              <a href="https://instagram.com" target="_blank" rel="noreferrer" className="text-[#504539] hover:text-[#5e6540] transition-colors">
-                Instagram @cozyretreat
+              <a href={`tel:${PROPERTY_INFO.phone.replace(/\s/g, '')}`} className="text-[#504539] hover:text-[#5e6540] transition-colors">
+                {PROPERTY_INFO.phone}
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/wings_resort/" target="_blank" rel="noreferrer" className="text-[#504539] hover:text-[#5e6540] transition-colors">
+                Instagram @wings_resort
               </a>
             </li>
           </ul>
+        </div>
+
+        {/* Visit */}
+        <div>
+          <h5 className="font-semibold text-sm uppercase tracking-widest mb-4 text-[#201b16]">Visit</h5>
+          <a
+            href="https://maps.google.com/?q=No:4/297,+Selas+Road,+Palada,+Ketti,+Udagamandalam,+Ooty-643001,+Tamil+Nadu"
+            target="_blank"
+            rel="noreferrer"
+            className="flex items-start gap-2 text-sm text-[#504539] hover:text-[#5e6540] transition-colors leading-relaxed"
+          >
+            <MapPin className="w-4 h-4 mt-0.5 shrink-0 text-[#5e6540]" />
+            <span>
+              No: 4/297, Selas Road, Palada, Ketti,<br />
+              Udagamandalam, Ooty &ndash; 643001,<br />
+              Tamil Nadu
+            </span>
+          </a>
         </div>
       </div>
 

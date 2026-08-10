@@ -5,6 +5,7 @@ import {
 } from 'lucide-react';
 import { FACILITY_CATEGORIES } from '../data/mockData';
 import { FacilityCategory } from '../types';
+import { AnimatedEyebrow, AnimatedTitle, AnimatedParagraph } from './AnimatedHeading';
 
 const CATEGORY_ICONS: Record<FacilityCategory['iconName'], LucideIcon> = {
   facilities: Home,
@@ -58,16 +59,16 @@ export const FacilitiesSection: React.FC = () => {
       </div>
 
       <div className="max-w-[1320px] mx-auto text-center mb-14 relative z-10">
-        <p className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#8c7853] mb-3">
+        <AnimatedEyebrow className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#8c7853] mb-3">
           THE OOTY VILLA
-        </p>
-        <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif text-[#201b16] leading-tight font-normal mb-4">
+        </AnimatedEyebrow>
+        <AnimatedTitle className="text-3xl sm:text-4xl md:text-5xl font-serif text-[#201b16] leading-tight font-normal mb-4">
           Common facilities,<br />
           shared by <span className="italic font-serif text-[#5e6540]">every room.</span>
-        </h2>
-        <p className="text-sm sm:text-base text-[#504539] max-w-xl mx-auto leading-relaxed">
+        </AnimatedTitle>
+        <AnimatedParagraph className="text-sm sm:text-base text-[#504539] max-w-xl mx-auto leading-relaxed">
           {totalCount}+ comforts and conveniences available across the entire retreat &mdash; no matter which room you book.
-        </p>
+        </AnimatedParagraph>
       </div>
 
       {/* Panel */}

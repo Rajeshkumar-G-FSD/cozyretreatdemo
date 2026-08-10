@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { JOURNAL_ARTICLES } from '../data/mockData';
 import { JournalArticle } from '../types';
 import { ArrowRight, BookOpen, Clock, X } from 'lucide-react';
+import { AnimatedEyebrow, AnimatedTitle } from './AnimatedHeading';
 
 export const JournalSection: React.FC = () => {
   const [activeArticle, setActiveArticle] = useState<JournalArticle | null>(null);
@@ -10,12 +11,12 @@ export const JournalSection: React.FC = () => {
     <section id="journal" className="py-24 px-6 bg-[#F8F3EA] max-w-[1440px] mx-auto">
       <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4">
         <div>
-          <p className="text-xs font-bold tracking-[0.25em] uppercase text-[#504539] mb-2">
+          <AnimatedEyebrow className="text-xs font-bold tracking-[0.25em] uppercase text-[#504539] mb-2">
             From the Journal
-          </p>
-          <h2 className="text-4xl sm:text-5xl font-serif text-[#201b16]">
+          </AnimatedEyebrow>
+          <AnimatedTitle className="text-4xl sm:text-5xl font-serif text-[#201b16]">
             Insights on organic living & space design.
-          </h2>
+          </AnimatedTitle>
         </div>
       </div>
 

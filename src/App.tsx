@@ -4,12 +4,13 @@ import { Hero } from './components/Hero';
 import { ServicesSection } from './components/ServicesSection';
 import { ProjectsSection } from './components/ProjectsSection';
 import { FacilitiesSection } from './components/FacilitiesSection';
+import { AboutPropertySection } from './components/AboutPropertySection';
 import { FounderSection } from './components/FounderSection';
 import { ProcessSection } from './components/ProcessSection';
-import { WhyChooseUs } from './components/WhyChooseUs';
 import { TestimonialsSection } from './components/TestimonialsSection';
 import { CTASection } from './components/CTASection';
 import { JournalSection } from './components/JournalSection';
+import { FAQSection } from './components/FAQSection';
 import { Footer } from './components/Footer';
 
 import { ServiceDetailModal } from './components/ServiceDetailModal';
@@ -69,20 +70,23 @@ export default function App() {
         {/* Common Facilities & Amenities */}
         <FacilitiesSection />
 
+        {/* About the Property */}
+        <AboutPropertySection />
+
         {/* Founder Story */}
         <FounderSection />
 
-        {/* 5-Step Process */}
+        {/* 5-Step Process (includes the Why Choose Us panel) */}
         <ProcessSection />
-
-        {/* Organic Features & Ethos */}
-        <WhyChooseUs />
 
         {/* Testimonial Stories */}
         <TestimonialsSection />
 
         {/* Journal Articles */}
         <JournalSection />
+
+        {/* Frequently Asked Questions */}
+        <FAQSection />
 
         {/* Call to Action */}
         <CTASection onBookConsultation={() => handleOpenConsultation()} />

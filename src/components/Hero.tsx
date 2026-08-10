@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { AnimatedEyebrow, AnimatedTitle, AnimatedParagraph } from './AnimatedHeading';
 
 const heroSlides = [
   '/images/ooty_cozy_retreat_villa_teraceview.png',
@@ -57,19 +58,22 @@ export const Hero: React.FC<HeroProps> = ({ onExploreWork }) => {
         </div>
 
         <div className="relative z-20 max-w-xl pt-4 sm:pt-8 md:pt-12">
-          <p className="text-[11px] sm:text-xs font-semibold tracking-[0.25em] uppercase text-[#5e6540] mb-5 sm:mb-6">
+          <AnimatedEyebrow className="text-[11px] sm:text-xs font-semibold tracking-[0.25em] uppercase text-[#5e6540] mb-5 sm:mb-6">
             ORGANIC SPACES. INSPIRED LIVING.
-          </p>
+          </AnimatedEyebrow>
 
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-serif text-[#201b16] mb-6 leading-[1.08] tracking-tight font-normal">
+          <AnimatedTitle
+            as="h1"
+            className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-serif text-[#201b16] mb-6 leading-[1.08] tracking-tight font-normal"
+          >
             Beautiful interiors<br />
             that <span className="italic font-serif text-[#5e6540] font-normal">restore</span><br />
             and <span className="italic font-serif text-[#5e6540] font-normal">inspire.</span>
-          </h1>
+          </AnimatedTitle>
 
-          <p className="text-sm sm:text-base text-[#504539] mb-8 sm:mb-10 leading-relaxed max-w-sm sm:max-w-md font-sans font-normal">
+          <AnimatedParagraph className="text-sm sm:text-base text-[#504539] mb-8 sm:mb-10 leading-relaxed max-w-sm sm:max-w-md font-sans font-normal">
             We design wellness-inspired homes that blend natural beauty, function, and soulful living.
-          </p>
+          </AnimatedParagraph>
 
           <div>
             <a

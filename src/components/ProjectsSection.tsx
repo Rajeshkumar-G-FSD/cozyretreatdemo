@@ -2,6 +2,7 @@ import React from 'react';
 import { Project } from '../types';
 import { PROJECTS } from '../data/mockData';
 import { ArrowRight } from 'lucide-react';
+import { AnimatedEyebrow, AnimatedTitle } from './AnimatedHeading';
 
 interface ProjectsSectionProps {
   onSelectProject: (project: Project) => void;
@@ -14,12 +15,12 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onSelectProjec
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 sm:mb-16 gap-4">
           <div>
-            <p className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#8c7853] mb-3">
+            <AnimatedEyebrow className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#8c7853] mb-3">
               OUR PROJECTS
-            </p>
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif text-[#201b16] font-normal leading-tight">
+            </AnimatedEyebrow>
+            <AnimatedTitle className="text-3xl sm:text-4xl md:text-5xl font-serif text-[#201b16] font-normal leading-tight">
               Spaces that feel like home.
-            </h2>
+            </AnimatedTitle>
           </div>
 
           <a

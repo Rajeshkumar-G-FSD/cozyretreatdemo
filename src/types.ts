@@ -33,6 +33,10 @@ export interface Testimonial {
   location: string;
   avatar: string;
   projectTitle?: string;
+  rating?: number;
+  date?: string;
+  tags?: string[];
+  source?: 'google';
 }
 
 export interface ProcessStep {
@@ -87,6 +91,19 @@ export interface FacilityCategory {
   label: string;
   iconName: 'facilities' | 'view' | 'pets' | 'timing' | 'amenities' | 'services' | 'seating' | 'transfers';
   items: string[];
+}
+
+export interface RoomCategory {
+  id: string;
+  name: string;
+  description: string;
+  iconName: 'deluxe' | 'executive' | 'family' | 'villa';
+}
+
+export interface FAQItem {
+  id: string;
+  question: string;
+  answer: string;
 }
 
 export interface JournalArticle {
