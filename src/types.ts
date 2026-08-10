@@ -82,6 +82,13 @@ export interface StyleResult {
   recommendedService: string;
 }
 
+export interface FacilityCategory {
+  id: string;
+  label: string;
+  iconName: 'facilities' | 'view' | 'pets' | 'timing' | 'amenities' | 'services' | 'seating' | 'transfers';
+  items: string[];
+}
+
 export interface JournalArticle {
   id: string;
   title: string;

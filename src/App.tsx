@@ -3,6 +3,7 @@ import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { ServicesSection } from './components/ServicesSection';
 import { ProjectsSection } from './components/ProjectsSection';
+import { FacilitiesSection } from './components/FacilitiesSection';
 import { FounderSection } from './components/FounderSection';
 import { ProcessSection } from './components/ProcessSection';
 import { WhyChooseUs } from './components/WhyChooseUs';
@@ -64,6 +65,9 @@ export default function App() {
         <ProjectsSection
           onSelectProject={(project) => setSelectedProject(project)}
         />
+
+        {/* Common Facilities & Amenities */}
+        <FacilitiesSection />
 
         {/* Founder Story */}
         <FounderSection />

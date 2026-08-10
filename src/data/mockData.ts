@@ -1,6 +1,90 @@
-import { Service, Project, Testimonial, ProcessStep, StyleQuizQuestion, StyleResult, JournalArticle } from '../types';
+import { Service, Project, Testimonial, ProcessStep, StyleQuizQuestion, StyleResult, JournalArticle, FacilityCategory } from '../types';
 
 export const HERO_IMAGE = '/images/ooty_cozy_retreat_villa_view.png';
+
+// Common facilities & amenities available across every room at the Ooty retreat villa
+export const FACILITY_CATEGORIES: FacilityCategory[] = [
+  {
+    id: 'facilities',
+    label: 'Facilities',
+    iconName: 'facilities',
+    items: [
+      'Open Terrace',
+      'Room Heater Available',
+      'Shower Facility',
+      'Travel Assistance',
+      'Garden',
+      'Kitchen',
+      'Parking Available',
+      'No Smoking Room',
+      'Separate Kitchen For Veg And Non Veg',
+      'In Room Dining',
+      'Private Dining Area',
+    ],
+  },
+  {
+    id: 'hotel-view',
+    label: 'Hotel View',
+    iconName: 'view',
+    items: ['Garden View'],
+  },
+  {
+    id: 'pets-essentials',
+    label: 'Pets Essentials',
+    iconName: 'pets',
+    items: ['Pets Not Allowed'],
+  },
+  {
+    id: 'timing',
+    label: 'Timing',
+    iconName: 'timing',
+    items: ['Check In - 02:00 PM', 'Check Out - 11:00 AM'],
+  },
+  {
+    id: 'amenities',
+    label: 'Amenities',
+    iconName: 'amenities',
+    items: [
+      'Fan', 'Kids Toys', 'Group Friendly', "Kid's Friendly", 'WiFi', 'Meals Available',
+      'Electric Kettle Available', 'Hair Dryer Available', 'Housekeeping', 'Induction Available',
+      'Accept Donations', 'Microwave Available', 'Wardrobe', 'Clothes Rack',
+      'Cutlery/Crockery Available', 'Dish Washer Available', 'Drying Rack For Clothing',
+      'Geyser Available', 'Hot/Cold Water', 'Towels', 'Umbrella', 'RO Available', 'Refrigerator',
+      'Games', 'Stove Available', 'TV', 'Internet Access', 'DTH Available',
+      'Bathing Towels Available', 'Bonfire Pit', 'Books', 'Cooking Utensils', 'Couch', 'Cushions',
+      'Dining Table', 'Dishes And Silverware', 'Dustbins', 'Electrical Sockets',
+      'Express Check-In/Check-Out', 'Extra Bed On Request', 'Extra Mattress On Request',
+      'Family Rooms', 'Barbecue Grills', 'Free Toiletries', 'Group Activities Area', 'Hall',
+      'Hot Water', 'Iron/Ironing Board', 'Laptop Friendly', 'Multilingual Staff',
+      'Outdoor Furniture', 'Outdoor Sports', 'Pillows', 'Private Bathroom', 'Reading Lamp',
+      'Sanitary Bin', 'Sofa', 'Speakers', 'Toiletries', 'Shower', 'Fire-Extinguisher Available',
+      'Dining Area', 'Outdoor Games',
+    ],
+  },
+  {
+    id: 'services',
+    label: 'Services',
+    iconName: 'services',
+    items: [
+      'Wake-Up Calls', 'Safari Assistance', 'Caretaker', 'Dispensers For Disinfectants',
+      'Torch Available', 'Internet LAN', 'Socket Near Bed', 'Tour Assistance', 'Room Service',
+      'Extra Long Beds (> 6.5 Ft)', 'Laundry Service', 'Stay Supervisor Present',
+      'Free Water Refill', 'Daily Housekeeping',
+    ],
+  },
+  {
+    id: 'seating',
+    label: 'Common Seating Area',
+    iconName: 'seating',
+    items: ['Lounge', 'Lawn', 'Sitout Area', 'Terrace'],
+  },
+  {
+    id: 'transfers',
+    label: 'Transfers',
+    iconName: 'transfers',
+    items: ['Airport Transfer', 'Bus Station Transfers', 'Pickup And Drop Facility', 'Railway Station Transfer'],
+  },
+];
 
 export const SERVICES: Service[] = [
   {
