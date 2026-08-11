@@ -12,11 +12,12 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation }) => {
 
   const navLinks = [
     { name: 'HOME', href: '#hero' },
-    { name: 'ABOUT', href: '#about' },
+    { name: 'ABOUT US', href: '#about-retreat' },
     { name: 'SERVICES', href: '#services' },
-    { name: 'PROJECTS', href: '#projects' },
+    { name: 'PORTFOLIO', href: '#projects' },
     { name: 'FACILITIES', href: '#facilities' },
     { name: 'PROCESS', href: '#process' },
+    { name: 'REVIEWS', href: '#testimonials' },
     { name: 'JOURNAL', href: '#journal' },
     { name: 'CONTACT', href: '#footer' },
   ];
@@ -54,8 +55,9 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation }) => {
           </div>
         </a>
 
-        {/* Desktop Navigation Links */}
-        <nav className="hidden md:flex items-center gap-6 lg:gap-8 text-[11px] font-semibold tracking-[0.2em] uppercase text-[#201b16]">
+        {/* Desktop Navigation Links — 9 items need real room, so this only takes over from the
+            mobile drawer at xl; below that the full list would overflow/clip off-screen. */}
+        <nav className="hidden xl:flex items-center gap-5 2xl:gap-7 text-[11px] font-semibold tracking-[0.2em] uppercase text-[#201b16]">
           {navLinks.map((link, idx) => (
             <a
               key={link.name}
@@ -71,7 +73,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation }) => {
         </nav>
 
         {/* Desktop CTA Button */}
-        <div className="hidden md:flex items-center">
+        <div className="hidden xl:flex items-center">
           <button
             onClick={() => onOpenConsultation()}
             className="bg-[#4c5432] text-[#F8F3EA] px-6 py-3 rounded-full text-[10px] font-bold tracking-[0.2em] uppercase hover:bg-[#3d4427] transition-all duration-300 shadow-sm"
@@ -80,8 +82,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation }) => {
           </button>
         </div>
 
-        {/* Mobile Trigger */}
-        <div className="flex items-center gap-2 md:hidden">
+        {/* Mobile/Tablet Trigger — covers everything below xl, since the full nav needs xl+ to fit */}
+        <div className="flex items-center gap-2 xl:hidden">
           <button
             onClick={() => onOpenConsultation()}
             className="bg-[#4c5432] text-[#F8F3EA] px-3.5 py-2 rounded-full text-[9px] font-bold tracking-[0.15em] uppercase"
@@ -100,7 +102,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation }) => {
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="md:hidden bg-[#F8F3EA] border-b border-[#dfd9d1] px-6 py-6 space-y-4 animate-in slide-in-from-top duration-200">
+        <div className="xl:hidden bg-[#F8F3EA] border-b border-[#dfd9d1] px-6 py-6 space-y-4 animate-in slide-in-from-top duration-200">
           <nav className="flex flex-col space-y-3">
             {navLinks.map((link) => (
               <a

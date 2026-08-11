@@ -1,13 +1,17 @@
-import React, { useState, useEffect, useCallback, useMemo } from 'react';
+import React, { useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import { motion, useReducedMotion, AnimatePresence } from 'motion/react';
 import { TESTIMONIALS } from '../data/mockData';
 import { Testimonial } from '../types';
-import { ChevronLeft, ChevronRight, X, Check, Star, ThumbsUp, PenLine } from 'lucide-react';
+import { ChevronLeft, ChevronRight, ChevronDown, X, Check, Star, ThumbsUp, PenLine } from 'lucide-react';
 import { AnimatedEyebrow, AnimatedTitle } from './AnimatedHeading';
 import { DecryptText } from './DecryptText';
 
 // How long a slide stays up, once its quote has fully decrypted, before auto-advancing
 const READ_MS = 2800;
+
+// Every card — short review or long — renders at this same fixed height;
+// the quote area scrolls internally rather than truncating or resizing the card.
+const CARD_HEIGHT = 420;
 
 // Avatar background rotates through the site's own palette so initials-only
 // avatars still feel designed rather than default-grey.
@@ -45,6 +49,31 @@ const ReviewCard: React.FC<{
 }> = ({ testimonial, index, compact, decrypt, onQuoteRevealed }) => {
   const initials = testimonial.avatar || testimonial.name.charAt(0);
   const avatarColor = AVATAR_COLORS[index % AVATAR_COLORS.length];
+  const quoteRef = useRef<HTMLDivElement>(null);
+  const [hasMore, setHasMore] = useState(false);
+
+  // Only true when the quote genuinely doesn't fit — drives an honest
+  // "scroll for more" cue rather than a fake one shown on every card.
+  const checkOverflow = useCallback(() => {
+    const el = quoteRef.current;
+    if (!el) return;
+    // Hides itself once the reader has scrolled down to the last of the text.
+    setHasMore(el.scrollHeight - el.clientHeight - el.scrollTop > 4);
+  }, []);
+
+  useEffect(() => {
+    checkOverflow();
+    const el = quoteRef.current;
+    if (!el || typeof ResizeObserver === 'undefined') return;
+    const observer = new ResizeObserver(checkOverflow);
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [checkOverflow, testimonial.quote]);
+
+  const handleRevealed = useCallback(() => {
+    checkOverflow();
+    onQuoteRevealed?.();
+  }, [checkOverflow, onQuoteRevealed]);
 
   return (
     <div
@@ -104,28 +133,35 @@ const ReviewCard: React.FC<{
         </div>
       )}
 
-      {/* Quote */}
-      <p
-        className="text-[13px] sm:text-sm text-[#3a3128] font-sans leading-relaxed"
-        style={{
-          display: '-webkit-box',
-          WebkitLineClamp: 7,
-          WebkitBoxOrient: 'vertical',
-          overflow: 'hidden',
-        }}
-      >
-        {decrypt ? (
-          <DecryptText
-            text={testimonial.quote}
-            characters={QUOTE_CHARS}
-            speed={45}
-            duration={32}
-            onComplete={onQuoteRevealed}
-          />
-        ) : (
-          testimonial.quote
+      {/* Quote — full text always, scrolling inside its own space rather than
+          truncating, so every card can share the same fixed height. */}
+      <div className="relative flex-1 min-h-0">
+        <div ref={quoteRef} onScroll={checkOverflow} className="h-full overflow-y-auto pr-1 -mr-1">
+          <p className="text-[13px] sm:text-sm text-[#3a3128] font-sans leading-relaxed">
+            {decrypt ? (
+              <DecryptText
+                text={testimonial.quote}
+                characters={QUOTE_CHARS}
+                speed={45}
+                duration={32}
+                onComplete={handleRevealed}
+              />
+            ) : (
+              testimonial.quote
+            )}
+          </p>
+        </div>
+
+        {/* Honest "there's more" cue — only rendered when the text truly overflows */}
+        {hasMore && (
+          <div className="absolute bottom-0 left-0 right-1 flex items-end justify-center pb-0.5 pt-6 pointer-events-none bg-gradient-to-t from-[#FBF8F2] to-transparent">
+            <span className="flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-[#8c7853] bg-[#FBF8F2] px-2 rounded-full">
+              Scroll for more
+              <ChevronDown className="w-3 h-3" />
+            </span>
+          </div>
         )}
-      </p>
+      </div>
     </div>
   );
 };
@@ -241,7 +277,7 @@ export const TestimonialsSection: React.FC = () => {
           onFocus={() => setIsPaused(true)}
           onBlur={() => setIsPaused(false)}
         >
-          <div className="relative h-[360px] flex items-center justify-center">
+          <div className="relative flex items-center justify-center" style={{ height: CARD_HEIGHT }}>
             {TESTIMONIALS.map((t, idx) => {
               const offset = offsetOf(idx);
               const abs = Math.abs(offset);
@@ -250,7 +286,11 @@ export const TestimonialsSection: React.FC = () => {
                 <motion.div
                   key={t.id}
                   className={`absolute top-1/2 left-1/2 w-[360px] ${offset !== 0 ? 'cursor-pointer' : ''}`}
-                  style={{ marginLeft: '-180px', marginTop: '-180px', transformStyle: 'preserve-3d' }}
+                  style={{
+                    marginLeft: '-180px',
+                    marginTop: -CARD_HEIGHT / 2,
+                    transformStyle: 'preserve-3d',
+                  }}
                   animate={{
                     x: offset * spacing,
                     rotateY: -offset * angle,
@@ -262,7 +302,7 @@ export const TestimonialsSection: React.FC = () => {
                   onClick={() => offset !== 0 && goTo(idx)}
                   aria-hidden={offset !== 0}
                 >
-                  <div className="h-[360px]">
+                  <div style={{ height: CARD_HEIGHT }}>
                     <ReviewCard
                       testimonial={t}
                       index={idx}
@@ -291,13 +331,15 @@ export const TestimonialsSection: React.FC = () => {
               exit={{ opacity: 0, x: prefersReducedMotion ? 0 : -40 }}
               transition={springTransition}
             >
-              <ReviewCard
-                testimonial={TESTIMONIALS[currentIndex]}
-                index={currentIndex}
-                compact
-                decrypt
-                onQuoteRevealed={handleQuoteRevealed}
-              />
+              <div style={{ height: CARD_HEIGHT }}>
+                <ReviewCard
+                  testimonial={TESTIMONIALS[currentIndex]}
+                  index={currentIndex}
+                  compact
+                  decrypt
+                  onQuoteRevealed={handleQuoteRevealed}
+                />
+              </div>
             </motion.div>
           </AnimatePresence>
         </div>

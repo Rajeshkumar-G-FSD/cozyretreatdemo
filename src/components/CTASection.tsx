@@ -10,8 +10,8 @@ export const CTASection: React.FC<CTASectionProps> = ({ onBookConsultation }) =>
     <section className="py-12 sm:py-20 px-6 max-w-[1320px] mx-auto relative">
       <div className="bg-[#4c5432] rounded-3xl p-6 sm:p-10 md:p-12 flex flex-col md:flex-row items-center justify-between relative overflow-hidden shadow-xl gap-8">
         {/* Left Side: Circular Image of Pottery/Decor */}
-        <div className="flex items-center gap-6 z-10 w-full md:w-auto">
-          <div className="w-28 h-28 sm:w-36 sm:h-36 rounded-2xl overflow-hidden shrink-0 border-2 border-[#69724a]">
+        <div className="flex flex-col sm:flex-row items-center gap-5 sm:gap-6 z-10 w-full md:w-auto text-center sm:text-left">
+          <div className="w-24 h-24 sm:w-28 sm:h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden shrink-0 border-2 border-[#69724a]">
             <img
               src="https://images.unsplash.com/photo-1616046229478-9901c5536a45?auto=format&fit=crop&w=600&q=80"
               alt="Ceramics and wooden decor"
@@ -43,7 +43,7 @@ export const CTASection: React.FC<CTASectionProps> = ({ onBookConsultation }) =>
         </div>
 
         {/* Right Botanical Line Art Overlay */}
-        <div className="absolute right-0 bottom-0 w-36 h-36 pointer-events-none opacity-25 text-[#e0d6c3]">
+        <div className="absolute right-0 bottom-0 w-20 h-20 sm:w-28 sm:h-28 md:w-36 md:h-36 pointer-events-none opacity-25 text-[#e0d6c3]">
           <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="1">
             <path d="M10 90 C30 60 50 30 90 10" strokeLinecap="round" />
             <path d="M30 60 C20 50 15 35 25 25 C35 35 30 50 30 60Z" fill="currentColor" fillOpacity="0.1" />
