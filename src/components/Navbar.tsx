@@ -34,25 +34,13 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation }) => {
   return (
     <header className="bg-[#F8F3EA] z-50 w-full relative transition-all duration-300">
       <div className="max-w-[1440px] mx-auto px-6 sm:px-10 py-5 flex justify-between items-center">
-        {/* Brand Logo with Olive Branch */}
-        <a href="#hero" className="flex items-center gap-3 group">
-          <svg className="w-8 h-10 text-[#5e6540]" viewBox="0 0 24 32" fill="none" stroke="currentColor" strokeWidth="1.5">
-            {/* Stem */}
-            <path d="M12 28C12 20 12 12 12 4" strokeLinecap="round" />
-            {/* Leaves */}
-            <path d="M12 22C8 20 5 16 6 12C10 13 12 17 12 22Z" fill="currentColor" fillOpacity="0.2" />
-            <path d="M12 18C16 16 19 12 18 8C14 9 12 13 12 18Z" fill="currentColor" fillOpacity="0.2" />
-            <path d="M12 13C9 11 6 7 7 3C11 4 12 8 12 13Z" fill="currentColor" fillOpacity="0.2" />
-            <path d="M12 9C15 7 17 4 16 1C13 2 12 5 12 9Z" fill="currentColor" fillOpacity="0.2" />
-          </svg>
-          <div className="flex flex-col">
-            <span className="font-serif text-2xl font-normal tracking-tight text-[#201b16] leading-none">
-              cozy
-            </span>
-            <span className="text-[9px] font-sans tracking-[0.3em] uppercase text-[#201b16] font-medium mt-0.5">
-              retreat
-            </span>
-          </div>
+        {/* Brand Logo */}
+        <a href="#hero" className="flex items-center group">
+          <img
+            src="/images/cozy_retreat_logo.png"
+            alt="Cozy Retreat"
+            className="h-12 sm:h-14 w-auto"
+          />
         </a>
 
         {/* Desktop Navigation Links — 9 items need real room, so this only takes over from the
